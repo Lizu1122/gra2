@@ -1,0 +1,2312 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="十三行行動博物館｜走進臺灣考古現場，認識千年前的史前文化。">
+    <title>十三行行動博物館 ｜ Shihsanhang Mobile Museum</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== 頂部品牌列 ===== -->
+    <header class="site-header" role="banner">
+        <div class="brand">
+            <div class="brand__mark" aria-hidden="true">
+                <svg viewBox="0 0 60 60" width="42" height="42">
+                    <polygon points="10,50 30,8 50,50" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                    <polygon points="18,50 30,26 42,50" fill="currentColor" opacity="0.85"/>
+                    <line x1="6" y1="54" x2="54" y2="54" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </div>
+            <div class="brand__text">
+                <h1 class="brand__title">十三行行動博物館</h1>
+                <p class="brand__subtitle">SHIHSANHANG&nbsp;|&nbsp;Mobile Museum of Archaeology</p>
+            </div>
+        </div>
+
+        <nav class="top-nav" aria-label="主要導覽">
+            <a href="#" class="top-nav__link active">行動展廳</a>
+            <a href="#" class="top-nav__link">教學資源</a>
+            <a href="#" class="top-nav__link">關於專題</a>
+            <button class="top-nav__lang" type="button" aria-label="切換語言">中／EN</button>
+        </nav>
+    </header>
+
+    <!-- ===== 主版型：側邊欄 + 內容 ===== -->
+    <div class="layout">
+
+        <!-- ===== 側邊單元導覽 ===== -->
+        <aside class="sidebar" aria-label="單元導覽">
+            <div class="sidebar__head">
+                <span class="sidebar__eyebrow">UNIT NAVIGATION</span>
+                <h2 class="sidebar__title">學習單元</h2>
+                <div class="sidebar__rule" aria-hidden="true"></div>
+            </div>
+
+            <ul class="unit-list" role="list">
+                <li class="unit-item is-active" data-unit="1">
+                    <button class="unit-item__btn" type="button" aria-current="page">
+                        <span class="unit-item__no">01</span>
+                        <span class="unit-item__body">
+                            <span class="unit-item__name">初識十三行</span>
+                            <span class="unit-item__desc">考古現場・建築・信仰</span>
+                        </span>
+                        <span class="unit-item__status" aria-hidden="true">●</span>
+                    </button>
+                    <ul class="sub-list" role="list">
+                        <li><a href="#sub-1-1" class="sub-link is-current">1-1　我們的考古日記</a></li>
+                        <li><a href="#sub-1-2" class="sub-link">1-2　奇特的房子</a></li>
+                        <li><a href="#sub-1-3" class="sub-link">1-3　單元總結與評量</a></li>
+                    </ul>
+                </li>
+
+                <li class="unit-item is-locked" data-unit="2">
+                    <button class="unit-item__btn" type="button" disabled aria-disabled="true">
+                        <span class="unit-item__no">02</span>
+                        <span class="unit-item__body">
+                            <span class="unit-item__name">工藝大挑戰</span>
+                            <span class="unit-item__desc">陶器・煉鐵・玻璃珠</span>
+                        </span>
+                        <span class="unit-item__status" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="16" height="16">
+                                <path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <rect x="5" y="10" width="14" height="10" rx="1.5" fill="currentColor"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <span class="unit-item__hint">即將推出．敬請期待</span>
+                </li>
+
+                <li class="unit-item is-locked" data-unit="3">
+                    <button class="unit-item__btn" type="button" disabled aria-disabled="true">
+                        <span class="unit-item__no">03</span>
+                        <span class="unit-item__body">
+                            <span class="unit-item__name">社會與信仰</span>
+                            <span class="unit-item__desc">墓葬・人面陶罐・儀式</span>
+                        </span>
+                        <span class="unit-item__status" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="16" height="16">
+                                <path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <rect x="5" y="10" width="14" height="10" rx="1.5" fill="currentColor"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <span class="unit-item__hint">即將推出．敬請期待</span>
+                </li>
+            </ul>
+
+            <div class="sidebar__progress">
+                <div class="progress-label">
+                    <span>學習進度</span>
+                    <span class="progress-percent">33%</span>
+                </div>
+                <div class="progress-bar"><span style="width:33%"></span></div>
+            </div>
+        </aside>
+
+        <!-- ===== 主要內容區 ===== -->
+        <main class="content" id="main">
+
+            <!-- 區塊：單元標頭 -->
+            <section class="unit-hero" aria-labelledby="unit-1-title">
+                <div class="unit-hero__crumbs">
+                    <a href="#">行動展廳</a><span>／</span><a href="#">單元一</a><span>／</span><span>初識十三行</span>
+                </div>
+                <div class="unit-hero__grid">
+                    <div class="unit-hero__copy">
+                        <span class="unit-hero__eyebrow">UNIT 01　・　初識十三行</span>
+                        <h1 id="unit-1-title" class="unit-hero__title">走進<em>淡水河口</em>的<br>千年聚落</h1>
+                        <p class="unit-hero__lead">
+                            從一處被遺忘的考古遺址出發，認識十三行人的生活環境、獨特建築與信仰世界。本單元包含三個子主題，預計學習時間 <b>40 分鐘</b>。
+                        </p>
+                        <div class="unit-hero__meta">
+                            <span class="chip">年級｜國小高年級</span>
+                            <span class="chip">領域｜社會・自然</span>
+                            <span class="chip">時長｜40 分</span>
+                        </div>
+                    </div>
+                    <div class="unit-hero__visual" aria-hidden="true">
+                        <div class="hero-stack">
+                            <div class="hero-stack__slab hero-stack__slab--1"></div>
+                            <div class="hero-stack__slab hero-stack__slab--2"></div>
+                            <div class="hero-stack__slab hero-stack__slab--3"></div>
+                            <div class="hero-stack__sun"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== 子單元 1-1：我們的考古日記 ===== -->
+            <section id="sub-1-1" class="sub-section" aria-labelledby="sub-1-1-title">
+                <header class="sub-section__head">
+                    <span class="sub-section__index">1-1</span>
+                    <div>
+                        <h2 id="sub-1-1-title" class="sub-section__title">我們的考古日記</h2>
+                        <p class="sub-section__sub">滑動時光，看見淡水河口千年來的地景變遷。</p>
+                    </div>
+                    <span class="sub-section__time">10 min</span>
+                </header>
+
+                <div class="map-frame skeleton" data-skeleton="map">
+                    <svg class="estuary-map" id="estuaryMap" viewBox="0 0 800 460" role="img" aria-label="淡水河口時光地圖（向南遠眺）">
+                        <defs>
+                            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                                <stop id="skyStop1" offset="0%" stop-color="#A8C8E8"/>
+                                <stop id="skyStop2" offset="100%" stop-color="#D8E5F0"/>
+                            </linearGradient>
+                            <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+                                <stop id="waterStop1" offset="0%" stop-color="#5A8DBA"/>
+                                <stop id="waterStop2" offset="100%" stop-color="#2E5E80"/>
+                            </linearGradient>
+                            <linearGradient id="landGrad" x1="0" y1="0" x2="0" y2="1">
+                                <stop id="landStop1" offset="0%" stop-color="#C8C2B5"/>
+                                <stop id="landStop2" offset="100%" stop-color="#9A968A"/>
+                            </linearGradient>
+                            <linearGradient id="mtnGrad" x1="0" y1="0" x2="0" y2="1">
+                                <stop id="mtnStop1" offset="0%" stop-color="#88927A"/>
+                                <stop id="mtnStop2" offset="100%" stop-color="#4A5340"/>
+                            </linearGradient>
+                            <pattern id="waveTex" patternUnits="userSpaceOnUse" width="42" height="6">
+                                <path d="M0,3 Q10.5,0 21,3 T42,3" fill="none" stroke="#fff" stroke-width="0.6" opacity="0.18"/>
+                            </pattern>
+                            <pattern id="hatch" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(35)">
+                                <line x1="0" y1="0" x2="0" y2="8" stroke="#A6A6A6" stroke-width="0.5" opacity="0.3"/>
+                            </pattern>
+                            <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#FFE066" stop-opacity="0.6"/>
+                                <stop offset="100%" stop-color="#FFE066" stop-opacity="0"/>
+                            </radialGradient>
+                        </defs>
+
+                        <!-- 紙質紋理底 -->
+                        <rect x="0" y="0" width="800" height="460" fill="url(#hatch)" opacity="0.3"/>
+
+                        <!-- 天空 -->
+                        <rect class="sky-bg" x="0" y="0" width="800" height="240" fill="url(#skyGrad)"/>
+
+                        <!-- 雲彩（所有時代皆可見） -->
+                        <g class="clouds" fill="#fff">
+                            <ellipse cx="130" cy="50" rx="32" ry="7" opacity="0.7"/>
+                            <ellipse cx="160" cy="46" rx="18" ry="5" opacity="0.7"/>
+                            <ellipse cx="440" cy="40" rx="40" ry="8" opacity="0.65"/>
+                            <ellipse cx="478" cy="36" rx="20" ry="5" opacity="0.65"/>
+                            <ellipse cx="640" cy="80" rx="32" ry="7" opacity="0.6"/>
+                            <ellipse cx="666" cy="74" rx="16" ry="5" opacity="0.6"/>
+                        </g>
+
+                        <!-- ===== 觀音山（南岸 八里 代表性山岳，常駐顯示） ===== -->
+                        <g class="mountain-group">
+                            <!-- 主山體 -->
+                            <path d="M0,240 L30,210 L70,175 L115,135 L155,95 L200,70 L240,90 L280,125 L325,160 L365,190 L405,215 L450,235 L495,240 Z"
+                                  fill="url(#mtnGrad)" stroke="#4A5340" stroke-width="1" stroke-linejoin="round"/>
+                            <!-- 主峰高光（向陽面） -->
+                            <path d="M115,135 L155,95 L200,70 L240,90"
+                                  fill="none" stroke="rgba(255,255,255,0.34)" stroke-width="2.5" stroke-linejoin="round"/>
+                            <path d="M30,210 L70,175 L115,135"
+                                  fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" stroke-linejoin="round"/>
+                            <path d="M280,125 L325,160 L365,190"
+                                  fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1.2"/>
+                            <!-- 背陽面陰影 -->
+                            <path d="M200,70 L240,90 L280,125 L325,160 L365,190 L405,215 L450,235 L495,240 L200,240 Z"
+                                  fill="rgba(0,0,0,0.13)"/>
+                            <!-- 雲帶 -->
+                            <ellipse cx="172" cy="135" rx="58" ry="5" fill="#fff" opacity="0.55"/>
+                            <ellipse cx="290" cy="160" rx="40" ry="4" fill="#fff" opacity="0.4"/>
+                            <!-- 高度標示 -->
+                            <text x="200" y="62" text-anchor="middle" font-size="9" fill="#3D4530" font-weight="700" opacity="0.7">▲ 612m</text>
+                            <!-- 副峰 -->
+                            <path d="M495,240 L530,210 L575,225 L615,238 L640,240 Z"
+                                  fill="url(#mtnGrad)" stroke="#4A5340" stroke-width="0.8" stroke-linejoin="round" opacity="0.85"/>
+                            <path d="M530,210 L575,225"
+                                  fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+                            <!-- 飛鷹 -->
+                            <g fill="none" stroke="#1F1F1F" stroke-width="1.4" stroke-linecap="round">
+                                <path d="M180,85 Q185,81 190,85 Q195,81 200,85"/>
+                                <path d="M252,55 Q257,51 262,55 Q267,51 272,55"/>
+                            </g>
+                        </g>
+
+                        <!-- ===== 南岸 (八里) 平地（觀音山以外的可用海岸） ===== -->
+                        <path class="land-south"
+                              d="M0,240 Q120,247 240,242 Q360,238 480,245 Q560,250 640,243 Q720,238 800,242 L800,290 Q700,293 600,290 Q500,287 400,292 Q300,295 200,290 Q100,287 0,290 Z"
+                              fill="url(#landGrad)" stroke="#9A968A" stroke-width="0.8"/>
+                        <path d="M0,288 Q120,290 240,287 Q360,285 480,290 Q560,292 640,289 Q720,287 800,288"
+                              fill="none" stroke="#fff" stroke-width="0.6" opacity="0.4"/>
+
+                        <!-- ===== 淡水河 主水域 ===== -->
+                        <path class="water-river"
+                              d="M0,290 Q100,295 200,290 Q300,295 400,292 Q500,287 600,290 Q700,293 800,290 L800,395 Q700,398 600,395 Q500,392 400,397 Q300,400 200,395 Q100,392 0,398 Z"
+                              fill="url(#waterGrad)"/>
+                        <rect x="0" y="290" width="620" height="108" fill="url(#waveTex)" opacity="0.6"/>
+
+                        <!-- ===== 出海口（右側擴張的海域） ===== -->
+                        <path class="water-sea"
+                              d="M620,243 L800,242 L800,460 L620,460 Z"
+                              fill="url(#waterGrad)" opacity="0.94"/>
+                        <rect x="620" y="240" width="180" height="220" fill="url(#waveTex)" opacity="0.5"/>
+
+                        <!-- ===== 北岸 (淡水) 前景陸地 ===== -->
+                        <path class="land-north"
+                              d="M0,395 Q100,393 200,396 Q300,399 400,397 Q500,395 600,396 Q700,397 800,395 L800,460 L0,460 Z"
+                              fill="url(#landGrad)" stroke="#9A968A" stroke-width="0.8"/>
+                        <path d="M0,395 Q100,393 200,396 Q300,399 400,397 Q500,395 600,396 Q700,397 800,395"
+                              fill="none" stroke="#fff" stroke-width="0.6" opacity="0.4"/>
+
+                        <!-- ====================================================
+                             === 史前（PREHISTORIC）======================
+                             ==================================================== -->
+                        <g class="era-layer" data-era="prehistoric" opacity="0">
+                            <!-- 觀音山上的密林 -->
+                            <g class="forest-mountain" fill="#2E4220">
+                                <circle cx="55" cy="220" r="6"/>
+                                <circle cx="90" cy="195" r="7"/>
+                                <circle cx="120" cy="160" r="6"/>
+                                <circle cx="155" cy="125" r="6"/>
+                                <circle cx="195" cy="95" r="5"/>
+                                <circle cx="235" cy="110" r="6"/>
+                                <circle cx="280" cy="150" r="6"/>
+                                <circle cx="325" cy="180" r="6"/>
+                                <circle cx="365" cy="205" r="7"/>
+                                <circle cx="410" cy="225" r="6"/>
+                                <circle cx="450" cy="232" r="5"/>
+                            </g>
+                            <g fill="#3A5028">
+                                <circle cx="70" cy="210" r="5"/>
+                                <circle cx="105" cy="180" r="5"/>
+                                <circle cx="140" cy="145" r="5"/>
+                                <circle cx="170" cy="115" r="5"/>
+                                <circle cx="218" cy="90" r="5"/>
+                                <circle cx="258" cy="105" r="6"/>
+                                <circle cx="300" cy="140" r="5"/>
+                                <circle cx="345" cy="175" r="5"/>
+                                <circle cx="390" cy="215" r="5"/>
+                                <circle cx="430" cy="230" r="5"/>
+                                <circle cx="555" cy="218" r="5"/>
+                                <circle cx="590" cy="228" r="5"/>
+                            </g>
+
+                            <!-- 南岸河邊紅樹林 -->
+                            <g class="mangroves-south" fill="#3F5C3F">
+                                <circle cx="450" cy="284" r="4"/>
+                                <circle cx="485" cy="288" r="4"/>
+                                <circle cx="660" cy="285" r="4"/>
+                                <circle cx="690" cy="288" r="4"/>
+                                <circle cx="720" cy="285" r="4"/>
+                            </g>
+                            <!-- 北岸河邊紅樹林 -->
+                            <g class="mangroves-north" fill="#3F5C3F">
+                                <circle cx="50" cy="398" r="4"/>
+                                <circle cx="90" cy="395" r="4"/>
+                                <circle cx="320" cy="397" r="4"/>
+                                <circle cx="360" cy="394" r="4"/>
+                                <circle cx="560" cy="396" r="4"/>
+                                <circle cx="600" cy="394" r="4"/>
+                            </g>
+
+                            <!-- ⭐ 南岸八里：十三行 干欄式聚落 -->
+                            <g class="pre-village" transform="translate(540, 270)">
+                                <g class="pile-hut">
+                                    <line x1="-13" y1="-2" x2="-13" y2="6" stroke="#3A2A0A" stroke-width="2"/>
+                                    <line x1="-5"  y1="-2" x2="-5"  y2="6" stroke="#3A2A0A" stroke-width="2"/>
+                                    <line x1="5"   y1="-2" x2="5"   y2="6" stroke="#3A2A0A" stroke-width="2"/>
+                                    <line x1="13"  y1="-2" x2="13"  y2="6" stroke="#3A2A0A" stroke-width="2"/>
+                                    <rect x="-15" y="-9" width="30" height="9" fill="#A88A5C" stroke="#5A3A1A" stroke-width="0.8"/>
+                                    <polygon points="-17,-9 0,-24 17,-9" fill="#6B4A2A" stroke="#3A2A0A" stroke-width="0.8"/>
+                                </g>
+                                <g class="pile-hut" transform="translate(-32, 4)">
+                                    <line x1="-10" y1="-2" x2="-10" y2="5" stroke="#3A2A0A" stroke-width="1.5"/>
+                                    <line x1="-3"  y1="-2" x2="-3"  y2="5" stroke="#3A2A0A" stroke-width="1.5"/>
+                                    <line x1="4"   y1="-2" x2="4"   y2="5" stroke="#3A2A0A" stroke-width="1.5"/>
+                                    <line x1="10"  y1="-2" x2="10"  y2="5" stroke="#3A2A0A" stroke-width="1.5"/>
+                                    <rect x="-12" y="-7" width="24" height="7" fill="#A88A5C" stroke="#5A3A1A" stroke-width="0.6"/>
+                                    <polygon points="-13,-7 0,-18 13,-7" fill="#6B4A2A" stroke="#3A2A0A" stroke-width="0.6"/>
+                                </g>
+                                <g class="pile-hut" transform="translate(40, 6)">
+                                    <line x1="-9" y1="-2" x2="-9" y2="4" stroke="#3A2A0A" stroke-width="1.4"/>
+                                    <line x1="-2" y1="-2" x2="-2" y2="4" stroke="#3A2A0A" stroke-width="1.4"/>
+                                    <line x1="4"  y1="-2" x2="4"  y2="4" stroke="#3A2A0A" stroke-width="1.4"/>
+                                    <line x1="10" y1="-2" x2="10" y2="4" stroke="#3A2A0A" stroke-width="1.4"/>
+                                    <rect x="-11" y="-6" width="22" height="6" fill="#A88A5C" stroke="#5A3A1A" stroke-width="0.6"/>
+                                    <polygon points="-12,-6 -1,-16 11,-6" fill="#6B4A2A" stroke="#3A2A0A" stroke-width="0.6"/>
+                                </g>
+                                <!-- 火堆 -->
+                                <g transform="translate(8, 14)">
+                                    <ellipse cx="0" cy="0" rx="4" ry="1.2" fill="#3A2A0A"/>
+                                    <path d="M-2,-1 Q0,-6 2,-1" fill="#FF8A45"/>
+                                    <path d="M-1,-1 Q0,-4 1,-1" fill="#FFD068"/>
+                                </g>
+                            </g>
+
+                            <!-- 鹿群（南岸八里） -->
+                            <g class="pre-deer" transform="translate(700, 282)">
+                                <ellipse cx="0" cy="-3" rx="5" ry="2.2" fill="#A87A4A"/>
+                                <line x1="-3" y1="-1" x2="-3" y2="2" stroke="#6B4A2A" stroke-width="1"/>
+                                <line x1="-1" y1="-1" x2="-1" y2="2" stroke="#6B4A2A" stroke-width="1"/>
+                                <line x1="2"  y1="-1" x2="2"  y2="2" stroke="#6B4A2A" stroke-width="1"/>
+                                <line x1="4"  y1="-1" x2="4"  y2="2" stroke="#6B4A2A" stroke-width="1"/>
+                                <circle cx="5.5" cy="-5" r="1.7" fill="#A87A4A"/>
+                                <line x1="6" y1="-6" x2="7" y2="-8" stroke="#6B4A2A" stroke-width="0.6"/>
+                                <line x1="5" y1="-6" x2="4" y2="-8" stroke="#6B4A2A" stroke-width="0.6"/>
+                            </g>
+                            <g class="pre-deer" transform="translate(420, 285) scale(0.7)">
+                                <ellipse cx="0" cy="-3" rx="5" ry="2.2" fill="#8A6438"/>
+                                <line x1="-3" y1="-1" x2="-3" y2="2" stroke="#5A3A1A" stroke-width="1"/>
+                                <line x1="-1" y1="-1" x2="-1" y2="2" stroke="#5A3A1A" stroke-width="1"/>
+                                <line x1="2"  y1="-1" x2="2"  y2="2" stroke="#5A3A1A" stroke-width="1"/>
+                                <line x1="4"  y1="-1" x2="4"  y2="2" stroke="#5A3A1A" stroke-width="1"/>
+                                <circle cx="5.5" cy="-5" r="1.7" fill="#8A6438"/>
+                            </g>
+
+                            <!-- 北岸（淡水）史前環境：稀疏森林 + 凱達格蘭族小聚落 -->
+                            <g class="pre-village-north" transform="translate(280, 425)">
+                                <g class="pile-hut" transform="scale(0.85)">
+                                    <line x1="-10" y1="-2" x2="-10" y2="6" stroke="#3A2A0A" stroke-width="1.8"/>
+                                    <line x1="-3"  y1="-2" x2="-3"  y2="6" stroke="#3A2A0A" stroke-width="1.8"/>
+                                    <line x1="4"   y1="-2" x2="4"   y2="6" stroke="#3A2A0A" stroke-width="1.8"/>
+                                    <line x1="10"  y1="-2" x2="10"  y2="6" stroke="#3A2A0A" stroke-width="1.8"/>
+                                    <rect x="-12" y="-8" width="24" height="8" fill="#A88A5C" stroke="#5A3A1A" stroke-width="0.6"/>
+                                    <polygon points="-14,-8 0,-20 14,-8" fill="#6B4A2A" stroke="#3A2A0A" stroke-width="0.7"/>
+                                </g>
+                                <g class="pile-hut" transform="translate(28, 4) scale(0.7)">
+                                    <line x1="-9" y1="-2" x2="-9" y2="4" stroke="#3A2A0A" stroke-width="1.4"/>
+                                    <line x1="-2" y1="-2" x2="-2" y2="4" stroke="#3A2A0A" stroke-width="1.4"/>
+                                    <line x1="4"  y1="-2" x2="4"  y2="4" stroke="#3A2A0A" stroke-width="1.4"/>
+                                    <line x1="10" y1="-2" x2="10" y2="4" stroke="#3A2A0A" stroke-width="1.4"/>
+                                    <rect x="-11" y="-6" width="22" height="6" fill="#A88A5C" stroke="#5A3A1A" stroke-width="0.5"/>
+                                    <polygon points="-12,-6 0,-16 12,-6" fill="#6B4A2A" stroke="#3A2A0A" stroke-width="0.5"/>
+                                </g>
+                            </g>
+                            <!-- 北岸森林 -->
+                            <g class="forest-north" fill="#3A5028">
+                                <circle cx="80" cy="420" r="5"/>
+                                <circle cx="120" cy="425" r="5"/>
+                                <circle cx="160" cy="420" r="4"/>
+                                <circle cx="450" cy="425" r="5"/>
+                                <circle cx="490" cy="422" r="5"/>
+                                <circle cx="540" cy="425" r="4"/>
+                                <circle cx="600" cy="423" r="5"/>
+                                <circle cx="650" cy="425" r="5"/>
+                                <circle cx="710" cy="422" r="4"/>
+                                <circle cx="750" cy="425" r="5"/>
+                            </g>
+
+                            <!-- 河中：獨木舟（考古推測，史前人有水運能力） -->
+                            <g class="dugout-canoe" transform="translate(380, 345)">
+                                <ellipse cx="0" cy="0" rx="20" ry="4" fill="#4A2F1A" stroke="#2A1A0A" stroke-width="0.7"/>
+                                <ellipse cx="0" cy="-1.5" rx="17" ry="2" fill="#6B4A2A"/>
+                                <circle cx="-3" cy="-3" r="2" fill="#A88A5C"/>
+                                <line x1="0" y1="-3" x2="6" y2="-9" stroke="#3A2A0A" stroke-width="1"/>
+                                <rect x="5" y="-10" width="3" height="1.5" fill="#4A2F1A"/>
+                            </g>
+                            <g class="dugout-canoe" transform="translate(180, 360)">
+                                <ellipse cx="0" cy="0" rx="16" ry="3.5" fill="#4A2F1A" stroke="#2A1A0A" stroke-width="0.7"/>
+                                <ellipse cx="0" cy="-1.3" rx="13" ry="1.8" fill="#6B4A2A"/>
+                            </g>
+
+                            <!-- 飛鳥群 -->
+                            <g fill="none" stroke="#1F1F1F" stroke-width="1.3" stroke-linecap="round">
+                                <path d="M500,90 Q505,86 510,90 Q515,86 520,90"/>
+                                <path d="M600,110 Q604,106 608,110 Q612,106 616,110"/>
+                                <path d="M680,135 Q684,131 688,135 Q692,131 696,135"/>
+                            </g>
+
+                            <!-- 太陽 -->
+                            <circle cx="700" cy="60" r="22" fill="url(#sunGlow)"/>
+                            <circle cx="700" cy="60" r="14" fill="#FFE38A"/>
+
+                            <!-- 時代標籤 -->
+                            <g class="era-badge" transform="translate(36, 28)">
+                                <rect width="120" height="32" fill="rgba(46,66,32,0.88)" rx="2"/>
+                                <text x="60" y="14" text-anchor="middle" font-size="8" fill="#fff" letter-spacing="2">PREHISTORIC ERA</text>
+                                <text x="60" y="26" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">史前時代</text>
+                            </g>
+                        </g>
+
+                        <!-- ====================================================
+                             === 清領（QING）============================
+                             ==================================================== -->
+                        <g class="era-layer" data-era="qing" opacity="0">
+                            <!-- 觀音山 較稀疏的森林 -->
+                            <g class="qing-trees" fill="#5A6840">
+                                <circle cx="100" cy="220" r="5"/>
+                                <circle cx="140" cy="180" r="5"/>
+                                <circle cx="190" cy="120" r="4"/>
+                                <circle cx="240" cy="105" r="5"/>
+                                <circle cx="290" cy="155" r="5"/>
+                                <circle cx="340" cy="190" r="5"/>
+                                <circle cx="400" cy="220" r="5"/>
+                            </g>
+                            <g fill="#6E7848">
+                                <circle cx="120" cy="200" r="4"/>
+                                <circle cx="170" cy="140" r="4"/>
+                                <circle cx="220" cy="100" r="4"/>
+                                <circle cx="270" cy="130" r="4"/>
+                                <circle cx="320" cy="170" r="4"/>
+                            </g>
+
+                            <!-- ⭐ 南岸八里：清代為小型聚落（紅瓦三合院 + 渡船頭） -->
+                            <g class="qing-village-bali" transform="translate(620, 268)">
+                                <g>
+                                    <rect x="-12" y="-7" width="24" height="9" fill="#E8D4A8" stroke="#5A3A1A" stroke-width="0.5"/>
+                                    <polygon points="-14,-7 0,-16 14,-7" fill="#A8341F" stroke="#5A2010" stroke-width="0.6"/>
+                                    <rect x="-2" y="-2" width="4" height="4" fill="#3D2A18"/>
+                                    <rect x="-8" y="-3" width="3" height="3" fill="#3D2A18" opacity="0.7"/>
+                                    <rect x="5" y="-3" width="3" height="3" fill="#3D2A18" opacity="0.7"/>
+                                </g>
+                                <g transform="translate(-22, 1)">
+                                    <rect x="-10" y="-6" width="20" height="7" fill="#E8D4A8" stroke="#5A3A1A" stroke-width="0.5"/>
+                                    <polygon points="-12,-6 0,-13 12,-6" fill="#A8341F" stroke="#5A2010" stroke-width="0.5"/>
+                                </g>
+                            </g>
+                            <!-- 八里渡船頭 -->
+                            <g class="qing-dock-bali">
+                                <rect x="498" y="282" width="40" height="6" fill="#6B4A2A" stroke="#3A2A0A" stroke-width="0.6"/>
+                                <line x1="504" y1="288" x2="504" y2="293" stroke="#3A2A0A" stroke-width="1.2"/>
+                                <line x1="518" y1="288" x2="518" y2="293" stroke="#3A2A0A" stroke-width="1.2"/>
+                                <line x1="532" y1="288" x2="532" y2="293" stroke="#3A2A0A" stroke-width="1.2"/>
+                            </g>
+                            <!-- 八里少量農田 -->
+                            <g class="qing-fields-bali">
+                                <g transform="translate(680, 270)">
+                                    <rect width="60" height="14" fill="#B5BD78" stroke="#8A9050" stroke-width="0.6"/>
+                                    <line x1="0" y1="5" x2="60" y2="5" stroke="#8A9050" stroke-width="0.4"/>
+                                    <line x1="0" y1="10" x2="60" y2="10" stroke="#8A9050" stroke-width="0.4"/>
+                                    <line x1="20" y1="0" x2="20" y2="14" stroke="#8A9050" stroke-width="0.4"/>
+                                    <line x1="40" y1="0" x2="40" y2="14" stroke="#8A9050" stroke-width="0.4"/>
+                                </g>
+                            </g>
+
+                            <!-- ⭐ 北岸淡水：滬尾老街繁榮（紅磚街屋連棟 + 福佑宮 + 紅毛城） -->
+                            <!-- 紅毛城（1644 西班牙建，1867 英租為領事館） -->
+                            <g class="qing-redfort" transform="translate(110, 422)">
+                                <rect x="-16" y="-22" width="32" height="22" fill="#A8341F" stroke="#5A2010" stroke-width="0.6"/>
+                                <rect x="-18" y="-25" width="36" height="4" fill="#5A2010"/>
+                                <rect x="-12" y="-17" width="5" height="6" fill="#3D2A18"/>
+                                <rect x="-2" y="-17" width="5" height="6" fill="#3D2A18"/>
+                                <rect x="8" y="-17" width="5" height="6" fill="#3D2A18"/>
+                                <rect x="-3" y="-7" width="6" height="7" fill="#1A0A0A"/>
+                                <line x1="0" y1="-25" x2="0" y2="-32" stroke="#3A2A0A" stroke-width="0.8"/>
+                                <rect x="0" y="-32" width="8" height="3.5" fill="#1F3A5F"/>
+                            </g>
+                            <!-- 福佑宮（1796 媽祖廟） -->
+                            <g class="qing-temple" transform="translate(220, 422)">
+                                <rect x="-18" y="-15" width="36" height="15" fill="#E8D4A8" stroke="#5A3A1A" stroke-width="0.6"/>
+                                <polygon points="-22,-15 0,-26 22,-15" fill="#A8341F" stroke="#5A2010" stroke-width="0.6"/>
+                                <path d="M-22,-15 Q-25,-18 -28,-14" fill="none" stroke="#5A2010" stroke-width="0.6"/>
+                                <path d="M22,-15 Q25,-18 28,-14" fill="none" stroke="#5A2010" stroke-width="0.6"/>
+                                <line x1="0" y1="-26" x2="0" y2="-15" stroke="#5A2010" stroke-width="0.4"/>
+                                <rect x="-3" y="-8" width="6" height="8" fill="#5A2010"/>
+                                <text x="0" y="-19" text-anchor="middle" font-size="3.5" fill="#FFE066" font-weight="700">福佑宮</text>
+                            </g>
+                            <!-- 紅磚商業街（滬尾老街） -->
+                            <g class="qing-shophouses" transform="translate(380, 425)">
+                                <g>
+                                    <rect x="-60" y="-18" width="120" height="18" fill="#E8D4A8" stroke="#5A3A1A" stroke-width="0.5"/>
+                                    <polygon points="-62,-18 -50,-26 -38,-18" fill="#A8341F" stroke="#5A2010" stroke-width="0.5"/>
+                                    <polygon points="-38,-18 -26,-26 -14,-18" fill="#A8341F" stroke="#5A2010" stroke-width="0.5"/>
+                                    <polygon points="-14,-18 -2,-26 10,-18" fill="#A8341F" stroke="#5A2010" stroke-width="0.5"/>
+                                    <polygon points="10,-18 22,-26 34,-18" fill="#A8341F" stroke="#5A2010" stroke-width="0.5"/>
+                                    <polygon points="34,-18 46,-26 58,-18" fill="#A8341F" stroke="#5A2010" stroke-width="0.5"/>
+                                    <polygon points="58,-18 62,-26 62,-22" fill="#A8341F"/>
+                                </g>
+                                <g fill="#3D2A18">
+                                    <rect x="-56" y="-12" width="4" height="12"/>
+                                    <rect x="-48" y="-12" width="4" height="12"/>
+                                    <rect x="-40" y="-12" width="4" height="12"/>
+                                    <rect x="-32" y="-12" width="4" height="12"/>
+                                    <rect x="-24" y="-12" width="4" height="12"/>
+                                    <rect x="-16" y="-12" width="4" height="12"/>
+                                    <rect x="-8" y="-12" width="4" height="12"/>
+                                    <rect x="0" y="-12" width="4" height="12"/>
+                                    <rect x="8" y="-12" width="4" height="12"/>
+                                    <rect x="16" y="-12" width="4" height="12"/>
+                                    <rect x="24" y="-12" width="4" height="12"/>
+                                    <rect x="32" y="-12" width="4" height="12"/>
+                                    <rect x="40" y="-12" width="4" height="12"/>
+                                    <rect x="48" y="-12" width="4" height="12"/>
+                                    <rect x="56" y="-12" width="4" height="12"/>
+                                </g>
+                                <g transform="translate(0, -32)">
+                                    <rect x="-22" y="-3" width="44" height="6" fill="#5A3A1A" stroke="#3A1A0A" stroke-width="0.4"/>
+                                    <text x="0" y="1.5" text-anchor="middle" font-size="4.5" fill="#FFE066" font-weight="700">滬尾老街</text>
+                                </g>
+                            </g>
+                            <!-- 滬尾砲台（1886）-->
+                            <g class="qing-fort" transform="translate(540, 420)">
+                                <rect x="-22" y="-12" width="44" height="12" fill="#7A7568" stroke="#3D3D38" stroke-width="0.6"/>
+                                <rect x="-22" y="-16" width="6" height="4" fill="#7A7568"/>
+                                <rect x="-12" y="-16" width="6" height="4" fill="#7A7568"/>
+                                <rect x="-2" y="-16" width="6" height="4" fill="#7A7568"/>
+                                <rect x="8" y="-16" width="6" height="4" fill="#7A7568"/>
+                                <rect x="18" y="-16" width="4" height="4" fill="#7A7568"/>
+                                <rect x="-3" y="-6" width="6" height="3" fill="#1F1F1F"/>
+                            </g>
+                            <!-- 漁網晾曬 -->
+                            <g class="fishing-net">
+                                <line x1="620" y1="412" x2="660" y2="412" stroke="#5A3A1A" stroke-width="0.8"/>
+                                <line x1="625" y1="412" x2="625" y2="425" stroke="#5A3A1A" stroke-width="0.5"/>
+                                <line x1="640" y1="412" x2="640" y2="425" stroke="#5A3A1A" stroke-width="0.5"/>
+                                <line x1="655" y1="412" x2="655" y2="425" stroke="#5A3A1A" stroke-width="0.5"/>
+                                <line x1="620" y1="418" x2="660" y2="418" stroke="#5A3A1A" stroke-width="0.4" opacity="0.7"/>
+                                <line x1="620" y1="424" x2="660" y2="424" stroke="#5A3A1A" stroke-width="0.4" opacity="0.7"/>
+                            </g>
+
+                            <!-- ⭐ 河中：戎克船（清代主力商船） -->
+                            <g class="junk-fleet">
+                                <g transform="translate(440, 340)">
+                                    <path d="M-25,3 Q0,9 25,3 L21,11 L-21,11 Z" fill="#5A3A1A" stroke="#3A2A0A" stroke-width="1"/>
+                                    <line x1="0" y1="3" x2="0" y2="-28" stroke="#3A2A0A" stroke-width="1.6"/>
+                                    <path d="M0,-28 L0,-2 L20,-4 Z" fill="#E8D4A8" stroke="#5A3A1A" stroke-width="1"/>
+                                    <path d="M0,-14 L-14,-12 L0,-2 Z" fill="#D4BC88" stroke="#5A3A1A" stroke-width="0.8"/>
+                                    <line x1="2" y1="-25" x2="18" y2="-25" stroke="#5A3A1A" stroke-width="0.4" opacity="0.6"/>
+                                    <line x1="3" y1="-20" x2="18" y2="-20" stroke="#5A3A1A" stroke-width="0.4" opacity="0.6"/>
+                                    <line x1="4" y1="-15" x2="18" y2="-15" stroke="#5A3A1A" stroke-width="0.4" opacity="0.6"/>
+                                    <rect x="-2" y="-32" width="4" height="4" fill="#A8341F"/>
+                                </g>
+                                <g transform="translate(220, 355)">
+                                    <path d="M-18,2 Q0,7 18,2 L15,8 L-15,8 Z" fill="#5A3A1A" stroke="#3A2A0A" stroke-width="1"/>
+                                    <line x1="0" y1="2" x2="0" y2="-20" stroke="#3A2A0A" stroke-width="1.3"/>
+                                    <path d="M0,-20 L0,-2 L15,-4 Z" fill="#E8D4A8" stroke="#5A3A1A" stroke-width="1"/>
+                                </g>
+                                <g transform="translate(710, 370)">
+                                    <path d="M-16,2 Q0,6 16,2 L13,7 L-13,7 Z" fill="#5A3A1A" stroke="#3A2A0A" stroke-width="1"/>
+                                    <line x1="0" y1="2" x2="0" y2="-18" stroke="#3A2A0A" stroke-width="1.2"/>
+                                    <path d="M0,-18 L0,-2 L13,-4 Z" fill="#E8D4A8" stroke="#5A3A1A" stroke-width="0.8"/>
+                                </g>
+                            </g>
+
+                            <!-- 太陽 (金黃午後) -->
+                            <circle cx="700" cy="60" r="20" fill="url(#sunGlow)"/>
+                            <circle cx="700" cy="60" r="13" fill="#F5C265"/>
+
+                            <!-- 時代標籤 -->
+                            <g class="era-badge" transform="translate(36, 28)">
+                                <rect width="120" height="32" fill="rgba(168,52,31,0.88)" rx="2"/>
+                                <text x="60" y="14" text-anchor="middle" font-size="8" fill="#fff" letter-spacing="2">QING DYNASTY</text>
+                                <text x="60" y="26" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">清領時期</text>
+                            </g>
+                        </g>
+
+                        <!-- ====================================================
+                             === 日治（JAPANESE）========================
+                             ==================================================== -->
+                        <g class="era-layer" data-era="japanese" opacity="0">
+                            <!-- 觀音山採煤遺跡（觀音山日治時期曾有小規模採煤） -->
+                            <g class="bali-mining" transform="translate(330, 232)">
+                                <ellipse cx="0" cy="0" rx="5" ry="3" fill="#1A1A1A"/>
+                                <rect x="-6" y="-3" width="12" height="3" fill="#3A2A0A"/>
+                                <line x1="-12" y1="3" x2="20" y2="3" stroke="#3A2A0A" stroke-width="0.6"/>
+                                <text x="0" y="-7" text-anchor="middle" font-size="5" fill="#3A2A0A" font-weight="700" opacity="0.7">煤礦</text>
+                            </g>
+
+                            <!-- ⭐ 南岸八里：渡船頭 + 紅磚民居（少量發展） -->
+                            <g class="bali-ferry-jp">
+                                <rect x="500" y="282" width="44" height="5" fill="#6B4A2A" stroke="#3A2A0A" stroke-width="0.5"/>
+                                <line x1="506" y1="287" x2="506" y2="293" stroke="#3A2A0A" stroke-width="1.2"/>
+                                <line x1="520" y1="287" x2="520" y2="293" stroke="#3A2A0A" stroke-width="1.2"/>
+                                <line x1="534" y1="287" x2="534" y2="293" stroke="#3A2A0A" stroke-width="1.2"/>
+                            </g>
+                            <g class="bali-house-jp" transform="translate(620, 268)">
+                                <rect x="-12" y="-8" width="24" height="9" fill="#D8C8A8" stroke="#5A3A1A" stroke-width="0.5"/>
+                                <polygon points="-14,-8 0,-16 14,-8" fill="#A8341F" stroke="#5A2010" stroke-width="0.5"/>
+                                <rect x="-2" y="-3" width="4" height="4" fill="#3D2A18"/>
+                            </g>
+                            <g class="bali-house-jp" transform="translate(680, 270)">
+                                <rect x="-10" y="-6" width="20" height="7" fill="#D8C8A8" stroke="#5A3A1A" stroke-width="0.5"/>
+                                <polygon points="-12,-6 0,-13 12,-6" fill="#A8341F" stroke="#5A2010" stroke-width="0.5"/>
+                            </g>
+                            <g class="bali-house-jp" transform="translate(720, 271)">
+                                <rect x="-8" y="-5" width="16" height="6" fill="#D8C8A8" stroke="#5A3A1A" stroke-width="0.4"/>
+                                <polygon points="-10,-5 0,-11 10,-5" fill="#A8341F" stroke="#5A2010" stroke-width="0.4"/>
+                            </g>
+
+                            <!-- ⭐⭐ 北岸淡水：北淡線鐵路（1901 年通車，歷史正確！） -->
+                            <g class="rail-track">
+                                <line x1="0" y1="436" x2="800" y2="436" stroke="#3D2A18" stroke-width="1.6"/>
+                                <line x1="0" y1="441" x2="800" y2="441" stroke="#3D2A18" stroke-width="1.6"/>
+                                <g stroke="#5A3A1A" stroke-width="1.5" stroke-linecap="round">
+                                    <line x1="15" y1="434" x2="15" y2="443"/>
+                                    <line x1="50" y1="434" x2="50" y2="443"/>
+                                    <line x1="85" y1="434" x2="85" y2="443"/>
+                                    <line x1="120" y1="434" x2="120" y2="443"/>
+                                    <line x1="155" y1="434" x2="155" y2="443"/>
+                                    <line x1="190" y1="434" x2="190" y2="443"/>
+                                    <line x1="225" y1="434" x2="225" y2="443"/>
+                                    <line x1="260" y1="434" x2="260" y2="443"/>
+                                    <line x1="295" y1="434" x2="295" y2="443"/>
+                                    <line x1="330" y1="434" x2="330" y2="443"/>
+                                    <line x1="365" y1="434" x2="365" y2="443"/>
+                                    <line x1="400" y1="434" x2="400" y2="443"/>
+                                    <line x1="435" y1="434" x2="435" y2="443"/>
+                                    <line x1="470" y1="434" x2="470" y2="443"/>
+                                    <line x1="505" y1="434" x2="505" y2="443"/>
+                                    <line x1="540" y1="434" x2="540" y2="443"/>
+                                    <line x1="575" y1="434" x2="575" y2="443"/>
+                                    <line x1="610" y1="434" x2="610" y2="443"/>
+                                    <line x1="645" y1="434" x2="645" y2="443"/>
+                                    <line x1="680" y1="434" x2="680" y2="443"/>
+                                    <line x1="715" y1="434" x2="715" y2="443"/>
+                                    <line x1="750" y1="434" x2="750" y2="443"/>
+                                    <line x1="785" y1="434" x2="785" y2="443"/>
+                                </g>
+                            </g>
+                            <!-- 蒸汽火車（北岸淡水） -->
+                            <g class="steam-train" transform="translate(380, 425)">
+                                <rect x="-50" y="-12" width="30" height="14" fill="#3A4248" stroke="#1A1F22" stroke-width="0.8"/>
+                                <rect x="-46" y="-9" width="5" height="5" fill="#9DCFEF"/>
+                                <rect x="-38" y="-9" width="5" height="5" fill="#9DCFEF"/>
+                                <rect x="-30" y="-9" width="5" height="5" fill="#9DCFEF"/>
+                                <rect x="-20" y="-15" width="32" height="17" fill="#1A1F22" stroke="#000" stroke-width="0.8"/>
+                                <rect x="-25" y="-9" width="6" height="11" fill="#3A4248"/>
+                                <rect x="-20" y="-22" width="14" height="9" fill="#3A4248"/>
+                                <rect x="-2" y="-22" width="6" height="9" fill="#1A1F22"/>
+                                <rect x="11" y="-9" width="2" height="6" fill="#5A6068"/>
+                                <g class="steam">
+                                    <ellipse cx="2" cy="-28" rx="5" ry="3" fill="#D8D8D8" opacity="0.85"/>
+                                    <ellipse cx="-3" cy="-34" rx="6" ry="4" fill="#C8C8C8" opacity="0.75"/>
+                                    <ellipse cx="-10" cy="-41" rx="7" ry="5" fill="#B8B8B8" opacity="0.65"/>
+                                    <ellipse cx="-18" cy="-46" rx="8" ry="5" fill="#A8A8A8" opacity="0.55"/>
+                                </g>
+                                <circle cx="-40" cy="4" r="3" fill="#1A1F22"/>
+                                <circle cx="-28" cy="4" r="3" fill="#1A1F22"/>
+                                <circle cx="-12" cy="4" r="4" fill="#1A1F22"/>
+                                <circle cx="3" cy="4" r="4" fill="#1A1F22"/>
+                                <circle cx="11" cy="4" r="3" fill="#1A1F22"/>
+                            </g>
+                            <text x="380" y="453" text-anchor="middle" font-size="6" fill="#3D2A18" font-weight="700" opacity="0.85" letter-spacing="1">北淡線（1901 通車）</text>
+
+                            <!-- 紅毛城（日治仍為英國領事館） -->
+                            <g class="j-redfort" transform="translate(80, 422)">
+                                <rect x="-15" y="-22" width="30" height="22" fill="#A8341F" stroke="#5A2010" stroke-width="0.5"/>
+                                <rect x="-17" y="-25" width="34" height="4" fill="#5A2010"/>
+                                <rect x="-11" y="-17" width="5" height="6" fill="#3D2A18"/>
+                                <rect x="-2" y="-17" width="5" height="6" fill="#3D2A18"/>
+                                <rect x="7" y="-17" width="5" height="6" fill="#3D2A18"/>
+                                <rect x="-3" y="-7" width="6" height="7" fill="#1A0A0A"/>
+                            </g>
+                            <!-- 馬偕醫館（西式洋館 1879 起） -->
+                            <g class="j-mackay" transform="translate(165, 418)">
+                                <rect x="-18" y="-22" width="36" height="22" fill="#E8D8B8" stroke="#5A3A1A" stroke-width="0.6"/>
+                                <polygon points="-20,-22 0,-32 20,-22" fill="#7A4A2A" stroke="#3A2A0A" stroke-width="0.6"/>
+                                <line x1="0" y1="-32" x2="0" y2="-22" stroke="#3A2A0A" stroke-width="0.4"/>
+                                <line x1="0" y1="-37" x2="0" y2="-32" stroke="#5A3A1A" stroke-width="1"/>
+                                <line x1="-3" y1="-34.5" x2="3" y2="-34.5" stroke="#5A3A1A" stroke-width="1"/>
+                                <rect x="-13" y="-17" width="5" height="6" fill="#4A6B85"/>
+                                <rect x="-3" y="-17" width="5" height="6" fill="#4A6B85"/>
+                                <rect x="7" y="-17" width="5" height="6" fill="#4A6B85"/>
+                                <rect x="-3" y="-8" width="6" height="8" fill="#3D2A18"/>
+                            </g>
+                            <!-- 紅磚街屋 -->
+                            <g class="j-redbrick" transform="translate(255, 422)">
+                                <rect x="-28" y="-18" width="56" height="18" fill="#A8341F" stroke="#5A2010" stroke-width="0.6"/>
+                                <line x1="-28" y1="-12" x2="28" y2="-12" stroke="#5A2010" stroke-width="0.3" opacity="0.7"/>
+                                <line x1="-28" y1="-6" x2="28" y2="-6" stroke="#5A2010" stroke-width="0.3" opacity="0.7"/>
+                                <polygon points="-30,-18 0,-25 30,-18" fill="#3A1A0A" stroke="#2A0A0A" stroke-width="0.4"/>
+                                <rect x="-22" y="-13" width="4" height="5" fill="#4A6B85"/>
+                                <rect x="-13" y="-13" width="4" height="5" fill="#4A6B85"/>
+                                <rect x="-4" y="-13" width="4" height="5" fill="#4A6B85"/>
+                                <rect x="5" y="-13" width="4" height="5" fill="#4A6B85"/>
+                                <rect x="14" y="-13" width="4" height="5" fill="#4A6B85"/>
+                                <rect x="22" y="-13" width="4" height="5" fill="#4A6B85"/>
+                                <rect x="-3" y="-6" width="6" height="6" fill="#3D2A18"/>
+                            </g>
+                            <!-- 教堂 (1933 馬偕教堂興建) -->
+                            <g class="j-church" transform="translate(345, 418)">
+                                <rect x="-16" y="-22" width="32" height="22" fill="#E8D8B8" stroke="#5A3A1A" stroke-width="0.6"/>
+                                <polygon points="-18,-22 0,-30 18,-22" fill="#5A3A1A" stroke="#3A2A0A" stroke-width="0.6"/>
+                                <rect x="-3" y="-35" width="6" height="13" fill="#E8D8B8" stroke="#5A3A1A" stroke-width="0.5"/>
+                                <polygon points="-3,-35 0,-42 3,-35" fill="#5A3A1A"/>
+                                <line x1="0" y1="-44" x2="0" y2="-42" stroke="#5A3A1A" stroke-width="1"/>
+                                <line x1="-2" y1="-43" x2="2" y2="-43" stroke="#5A3A1A" stroke-width="1"/>
+                                <circle cx="0" cy="-15" r="3" fill="#9DCFEF" stroke="#5A3A1A" stroke-width="0.5"/>
+                                <rect x="-10" y="-12" width="4" height="5" fill="#4A6B85"/>
+                                <rect x="6" y="-12" width="4" height="5" fill="#4A6B85"/>
+                            </g>
+                            <!-- 滬尾燈塔（淡水燈塔） -->
+                            <g class="j-lighthouse" transform="translate(465, 415)">
+                                <rect x="-4" y="-28" width="8" height="28" fill="#FFFFFF" stroke="#666" stroke-width="0.6"/>
+                                <rect x="-4" y="-18" width="8" height="3" fill="#A8341F"/>
+                                <rect x="-4" y="-8" width="8" height="3" fill="#A8341F"/>
+                                <rect x="-6" y="-32" width="12" height="4" fill="#3A3A3A"/>
+                                <circle cx="0" cy="-30" r="2" fill="#FFE066"/>
+                                <line x1="0" y1="-30" x2="14" y2="-26" stroke="#FFE066" stroke-width="0.7" opacity="0.55"/>
+                                <line x1="0" y1="-30" x2="-14" y2="-26" stroke="#FFE066" stroke-width="0.7" opacity="0.55"/>
+                            </g>
+                            <!-- 日式木造站房（淡水站） -->
+                            <g class="j-station" transform="translate(560, 420)">
+                                <rect x="-22" y="-15" width="44" height="15" fill="#D4B888" stroke="#5A3A1A" stroke-width="0.6"/>
+                                <polygon points="-24,-15 0,-23 24,-15" fill="#5A3A1A" stroke="#3A2A0A" stroke-width="0.5"/>
+                                <rect x="-3" y="-8" width="6" height="8" fill="#3D2A18"/>
+                                <rect x="-16" y="-10" width="6" height="4" fill="#4A6B85"/>
+                                <rect x="10" y="-10" width="6" height="4" fill="#4A6B85"/>
+                                <text x="0" y="-17" text-anchor="middle" font-size="3.5" fill="#3D2A18" font-weight="700">淡水驛</text>
+                            </g>
+                            <!-- 工廠煙囪 -->
+                            <g class="j-factory" transform="translate(660, 415)">
+                                <rect x="-12" y="-15" width="24" height="15" fill="#7A4A2A" stroke="#3A2A0A" stroke-width="0.5"/>
+                                <rect x="-4" y="-35" width="7" height="20" fill="#7A4A2A" stroke="#3A2A0A" stroke-width="0.6"/>
+                                <rect x="-5" y="-35" width="9" height="3" fill="#3A2A0A"/>
+                                <ellipse cx="-1" cy="-40" rx="6" ry="3" fill="#888" opacity="0.8"/>
+                                <ellipse cx="-5" cy="-48" rx="9" ry="4" fill="#999" opacity="0.6"/>
+                                <ellipse cx="-12" cy="-58" rx="12" ry="5" fill="#AAA" opacity="0.4"/>
+                            </g>
+                            <!-- 電線桿 -->
+                            <g class="poles" stroke="#3A2A0A" stroke-width="1.2" fill="none">
+                                <line x1="40" y1="410" x2="40" y2="395"/>
+                                <line x1="33" y1="395" x2="47" y2="395"/>
+                                <line x1="120" y1="410" x2="120" y2="395"/>
+                                <line x1="113" y1="395" x2="127" y2="395"/>
+                                <line x1="210" y1="410" x2="210" y2="395"/>
+                                <line x1="203" y1="395" x2="217" y2="395"/>
+                                <line x1="305" y1="410" x2="305" y2="395"/>
+                                <line x1="298" y1="395" x2="312" y2="395"/>
+                                <line x1="405" y1="410" x2="405" y2="395"/>
+                                <line x1="398" y1="395" x2="412" y2="395"/>
+                                <line x1="510" y1="410" x2="510" y2="395"/>
+                                <line x1="503" y1="395" x2="517" y2="395"/>
+                                <line x1="610" y1="410" x2="610" y2="395"/>
+                                <line x1="603" y1="395" x2="617" y2="395"/>
+                                <line x1="720" y1="410" x2="720" y2="395"/>
+                                <line x1="713" y1="395" x2="727" y2="395"/>
+                                <line x1="47" y1="397" x2="120" y2="397" opacity="0.65"/>
+                                <line x1="127" y1="397" x2="210" y2="397" opacity="0.65"/>
+                                <line x1="217" y1="397" x2="305" y2="397" opacity="0.65"/>
+                                <line x1="312" y1="397" x2="405" y2="397" opacity="0.65"/>
+                                <line x1="412" y1="397" x2="510" y2="397" opacity="0.65"/>
+                                <line x1="517" y1="397" x2="610" y2="397" opacity="0.65"/>
+                                <line x1="617" y1="397" x2="720" y2="397" opacity="0.65"/>
+                            </g>
+
+                            <!-- ⭐ 河中：渡輪 + 蒸汽船 -->
+                            <g class="ferry-jp" transform="translate(280, 345)">
+                                <path d="M-18,2 Q0,7 18,2 L15,9 L-15,9 Z" fill="#5A3A1A" stroke="#3A2A0A" stroke-width="0.8"/>
+                                <rect x="-10" y="-5" width="20" height="7" fill="#A8341F" stroke="#5A2010" stroke-width="0.5"/>
+                                <rect x="-2" y="-13" width="4" height="8" fill="#3A3A3A"/>
+                                <ellipse cx="0" cy="-18" rx="3" ry="2" fill="#999" opacity="0.6"/>
+                                <ellipse cx="-3" cy="-23" rx="4" ry="2.5" fill="#999" opacity="0.45"/>
+                            </g>
+                            <g class="steamship" transform="translate(680, 360)">
+                                <path d="M-26,0 Q0,5 26,0 L23,9 L-23,9 Z" fill="#3A3A3A" stroke="#1A1A1A" stroke-width="0.8"/>
+                                <rect x="-12" y="-10" width="24" height="10" fill="#D8D8D8" stroke="#3A3A3A" stroke-width="0.7"/>
+                                <rect x="-3" y="-22" width="5" height="12" fill="#3A3A3A"/>
+                                <ellipse cx="0" cy="-28" rx="3" ry="2" fill="#999" opacity="0.85"/>
+                                <ellipse cx="-3" cy="-34" rx="5" ry="3" fill="#999" opacity="0.65"/>
+                                <line x1="10" y1="-10" x2="10" y2="-22" stroke="#3A3A3A" stroke-width="0.6"/>
+                                <rect x="10" y="-22" width="3" height="1.5" fill="#A8341F"/>
+                            </g>
+
+                            <!-- 太陽 -->
+                            <circle cx="700" cy="60" r="20" fill="url(#sunGlow)"/>
+                            <circle cx="700" cy="60" r="12" fill="#D8B868"/>
+
+                            <!-- 時代標籤 -->
+                            <g class="era-badge" transform="translate(36, 28)">
+                                <rect width="120" height="32" fill="rgba(58,76,90,0.88)" rx="2"/>
+                                <text x="60" y="14" text-anchor="middle" font-size="8" fill="#fff" letter-spacing="2">JAPANESE ERA</text>
+                                <text x="60" y="26" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">日治時期</text>
+                            </g>
+                        </g>
+
+                        <!-- ====================================================
+                             === 現代（MODERN）==========================
+                             ==================================================== -->
+                        <g class="era-layer" data-era="modern" opacity="1">
+                            <!-- 觀音山現代化：山頂電視塔 + 風機 -->
+                            <g class="modern-mountain-top">
+                                <line x1="200" y1="70" x2="200" y2="56" stroke="#888" stroke-width="1"/>
+                                <circle cx="200" cy="55" r="2" fill="#FF4040">
+                                    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+                                </circle>
+                                <rect x="199" y="58" width="2" height="12" fill="#888"/>
+                            </g>
+                            <g class="modern-turbines">
+                                <g transform="translate(120, 145)">
+                                    <line x1="0" y1="0" x2="0" y2="-16" stroke="#fff" stroke-width="1"/>
+                                    <circle cx="0" cy="-16" r="1.2" fill="#888"/>
+                                    <line x1="0" y1="-16" x2="0" y2="-24" stroke="#fff" stroke-width="1"/>
+                                    <line x1="0" y1="-16" x2="7" y2="-12" stroke="#fff" stroke-width="1"/>
+                                    <line x1="0" y1="-16" x2="-7" y2="-12" stroke="#fff" stroke-width="1"/>
+                                </g>
+                                <g transform="translate(360, 195)">
+                                    <line x1="0" y1="0" x2="0" y2="-14" stroke="#fff" stroke-width="0.9"/>
+                                    <circle cx="0" cy="-14" r="1" fill="#888"/>
+                                    <line x1="0" y1="-14" x2="0" y2="-21" stroke="#fff" stroke-width="0.9"/>
+                                    <line x1="0" y1="-14" x2="6" y2="-10" stroke="#fff" stroke-width="0.9"/>
+                                    <line x1="0" y1="-14" x2="-6" y2="-10" stroke="#fff" stroke-width="0.9"/>
+                                </g>
+                            </g>
+
+                            <!-- ⭐ 南岸八里：十三行博物館（傾斜建築意象） + 八里左岸 -->
+                            <g class="museum" transform="translate(540, 268)">
+                                <polygon points="-22,2 22,2 20,-16 -24,-16" fill="#5A6470" stroke="#1A1F22" stroke-width="0.6"/>
+                                <polygon points="-24,-16 20,-16 17,-26 -27,-26" fill="#7A8490" stroke="#1A1F22" stroke-width="0.6"/>
+                                <rect x="-12" y="-12" width="3" height="4" fill="#9DCFEF"/>
+                                <rect x="-6" y="-12" width="3" height="4" fill="#9DCFEF"/>
+                                <rect x="0" y="-12" width="3" height="4" fill="#9DCFEF"/>
+                                <rect x="6" y="-12" width="3" height="4" fill="#9DCFEF"/>
+                                <line x1="-27" y1="-26" x2="17" y2="-26" stroke="#1F3A5F" stroke-width="0.4" opacity="0.6"/>
+                                <text x="-2" y="-3" font-size="4.5" fill="#fff" font-weight="700" letter-spacing="0.4">MUSEUM</text>
+                                <rect x="-12" y="2" width="24" height="3" fill="#A8A8A8" stroke="#666" stroke-width="0.3"/>
+                            </g>
+                            <g class="museum-annex" transform="translate(496, 273)">
+                                <polygon points="-12,0 14,0 12,-12 -14,-12" fill="#9DA8B5" stroke="#1A1F22" stroke-width="0.5"/>
+                                <rect x="-9" y="-9" width="3" height="3" fill="#1F3A5F"/>
+                                <rect x="-3" y="-9" width="3" height="3" fill="#1F3A5F"/>
+                                <rect x="3" y="-9" width="3" height="3" fill="#1F3A5F"/>
+                            </g>
+                            <line x1="500" y1="286" x2="800" y2="286" stroke="#D4A032" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/>
+                            <g class="bali-modern">
+                                <rect x="610" y="248" width="14" height="36" fill="#C8CCD0" stroke="#5A6068" stroke-width="0.4"/>
+                                <rect x="628" y="252" width="12" height="32" fill="#B5BAC0" stroke="#5A6068" stroke-width="0.4"/>
+                                <rect x="644" y="258" width="14" height="26" fill="#C0C5CA" stroke="#5A6068" stroke-width="0.4"/>
+                                <rect x="662" y="252" width="12" height="32" fill="#B5BAC0" stroke="#5A6068" stroke-width="0.4"/>
+                                <rect x="678" y="248" width="14" height="36" fill="#C0C5CA" stroke="#5A6068" stroke-width="0.4"/>
+                                <rect x="696" y="254" width="12" height="30" fill="#B5BAC0" stroke="#5A6068" stroke-width="0.4"/>
+                                <g fill="#FFE066">
+                                    <rect x="614" y="254" width="2" height="2"/>
+                                    <rect x="618" y="254" width="2" height="2"/>
+                                    <rect x="614" y="260" width="2" height="2"/>
+                                    <rect x="618" y="266" width="2" height="2"/>
+                                    <rect x="632" y="258" width="2" height="2"/>
+                                    <rect x="636" y="262" width="2" height="2"/>
+                                    <rect x="648" y="264" width="2" height="2"/>
+                                    <rect x="652" y="268" width="2" height="2"/>
+                                    <rect x="666" y="258" width="2" height="2"/>
+                                    <rect x="668" y="264" width="2" height="2"/>
+                                    <rect x="682" y="254" width="2" height="2"/>
+                                    <rect x="686" y="260" width="2" height="2"/>
+                                    <rect x="700" y="260" width="2" height="2"/>
+                                </g>
+                            </g>
+                            <!-- 八里挖子尾風機 -->
+                            <g class="bali-wind">
+                                <g transform="translate(740, 250)">
+                                    <line x1="0" y1="0" x2="0" y2="-26" stroke="#fff" stroke-width="1.2"/>
+                                    <circle cx="0" cy="-26" r="1.5" fill="#888"/>
+                                    <g class="blades">
+                                        <line x1="0" y1="-26" x2="0" y2="-34" stroke="#fff" stroke-width="1.1"/>
+                                        <line x1="0" y1="-26" x2="7" y2="-22" stroke="#fff" stroke-width="1.1"/>
+                                        <line x1="0" y1="-26" x2="-7" y2="-22" stroke="#fff" stroke-width="1.1"/>
+                                    </g>
+                                </g>
+                                <g transform="translate(780, 252)">
+                                    <line x1="0" y1="0" x2="0" y2="-22" stroke="#fff" stroke-width="1.1"/>
+                                    <circle cx="0" cy="-22" r="1.3" fill="#888"/>
+                                    <line x1="0" y1="-22" x2="0" y2="-29" stroke="#fff" stroke-width="1"/>
+                                    <line x1="0" y1="-22" x2="6" y2="-18" stroke="#fff" stroke-width="1"/>
+                                    <line x1="0" y1="-22" x2="-6" y2="-18" stroke="#fff" stroke-width="1"/>
+                                </g>
+                            </g>
+
+                            <!-- ⭐ 關渡大橋（連接北岸關渡與南岸八里, 1983 建成） -->
+                            <g class="bridge-modern">
+                                <line x1="260" y1="290" x2="260" y2="395" stroke="#A8341F" stroke-width="3"/>
+                                <line x1="400" y1="290" x2="400" y2="395" stroke="#A8341F" stroke-width="3"/>
+                                <path d="M260,290 Q330,250 400,290" fill="none" stroke="#C8421F" stroke-width="3"/>
+                                <path d="M260,395 Q330,425 400,395" fill="none" stroke="#A8341F" stroke-width="2"/>
+                                <g stroke="#A8341F" stroke-width="0.6" opacity="0.85">
+                                    <line x1="275" y1="290" x2="285" y2="270"/>
+                                    <line x1="295" y1="290" x2="300" y2="262"/>
+                                    <line x1="315" y1="290" x2="315" y2="255"/>
+                                    <line x1="330" y1="290" x2="330" y2="252"/>
+                                    <line x1="345" y1="290" x2="345" y2="255"/>
+                                    <line x1="360" y1="290" x2="360" y2="262"/>
+                                    <line x1="380" y1="290" x2="375" y2="270"/>
+                                </g>
+                                <rect x="258" y="395" width="4" height="6" fill="#888"/>
+                                <rect x="398" y="395" width="4" height="6" fill="#888"/>
+                            </g>
+
+                            <!-- ⭐ 北岸淡水：現代都市 -->
+                            <g class="m-redfort" transform="translate(60, 425)">
+                                <rect x="-13" y="-22" width="26" height="22" fill="#A8341F" stroke="#5A2010" stroke-width="0.5"/>
+                                <rect x="-15" y="-25" width="30" height="4" fill="#5A2010"/>
+                                <rect x="-9" y="-17" width="4" height="5" fill="#3D2A18"/>
+                                <rect x="-1" y="-17" width="4" height="5" fill="#3D2A18"/>
+                                <rect x="7" y="-17" width="4" height="5" fill="#3D2A18"/>
+                                <rect x="-2" y="-7" width="5" height="7" fill="#1A0A0A"/>
+                                <line x1="0" y1="-25" x2="0" y2="-32" stroke="#3A2A0A" stroke-width="0.8"/>
+                                <rect x="0" y="-32" width="7" height="3" fill="#1F3A5F"/>
+                            </g>
+                            <g class="city-tamsui">
+                                <rect x="115" y="395" width="20" height="32" fill="#B0B5BA" stroke="#5A6068" stroke-width="0.4"/>
+                                <rect x="140" y="388" width="22" height="39" fill="#C0C5CA" stroke="#5A6068" stroke-width="0.4"/>
+                                <rect x="167" y="392" width="18" height="35" fill="#B0B5BA" stroke="#5A6068" stroke-width="0.4"/>
+                                <rect x="190" y="382" width="22" height="45" fill="#C8CCD0" stroke="#5A6068" stroke-width="0.4"/>
+                                <rect x="217" y="390" width="18" height="37" fill="#B5BAC0" stroke="#5A6068" stroke-width="0.4"/>
+                                <g fill="#FFE066">
+                                    <rect x="119" y="402" width="2" height="2"/>
+                                    <rect x="127" y="402" width="2" height="2"/>
+                                    <rect x="119" y="410" width="2" height="2"/>
+                                    <rect x="131" y="416" width="2" height="2"/>
+                                    <rect x="144" y="394" width="2" height="2"/>
+                                    <rect x="152" y="394" width="2" height="2"/>
+                                    <rect x="158" y="402" width="2" height="2"/>
+                                    <rect x="144" y="410" width="2" height="2"/>
+                                    <rect x="156" y="418" width="2" height="2"/>
+                                    <rect x="171" y="398" width="2" height="2"/>
+                                    <rect x="179" y="404" width="2" height="2"/>
+                                    <rect x="194" y="388" width="2" height="2"/>
+                                    <rect x="202" y="388" width="2" height="2"/>
+                                    <rect x="194" y="398" width="2" height="2"/>
+                                    <rect x="206" y="404" width="2" height="2"/>
+                                    <rect x="194" y="416" width="2" height="2"/>
+                                    <rect x="221" y="396" width="2" height="2"/>
+                                    <rect x="227" y="402" width="2" height="2"/>
+                                </g>
+                            </g>
+                            <g class="mrt-tamsui" transform="translate(465, 425)">
+                                <rect x="-20" y="-12" width="40" height="12" fill="#1F3A5F" stroke="#0F1F35" stroke-width="0.5"/>
+                                <polygon points="-22,-12 0,-19 22,-12" fill="#0F1F35"/>
+                                <rect x="-16" y="-8" width="6" height="6" fill="#9DCFEF"/>
+                                <rect x="-7" y="-8" width="6" height="6" fill="#9DCFEF"/>
+                                <rect x="2" y="-8" width="6" height="6" fill="#9DCFEF"/>
+                                <rect x="11" y="-8" width="6" height="6" fill="#9DCFEF"/>
+                                <text x="0" y="-14" text-anchor="middle" font-size="3.5" fill="#fff" font-weight="700">MRT 淡水站</text>
+                            </g>
+                            <g class="m-church" transform="translate(530, 420)">
+                                <rect x="-12" y="-18" width="24" height="18" fill="#fff" stroke="#5A3A1A" stroke-width="0.5"/>
+                                <polygon points="-14,-18 0,-25 14,-18" fill="#A8341F" stroke="#5A2010" stroke-width="0.5"/>
+                                <rect x="-3" y="-32" width="6" height="14" fill="#fff" stroke="#5A3A1A" stroke-width="0.4"/>
+                                <polygon points="-3,-32 0,-38 3,-32" fill="#A8341F"/>
+                                <line x1="0" y1="-40" x2="0" y2="-38" stroke="#5A3A1A" stroke-width="1"/>
+                                <line x1="-2" y1="-39" x2="2" y2="-39" stroke="#5A3A1A" stroke-width="1"/>
+                                <circle cx="0" cy="-12" r="2.5" fill="#9DCFEF" stroke="#5A3A1A" stroke-width="0.4"/>
+                            </g>
+                            <g class="fisherman-wharf" transform="translate(600, 420)">
+                                <rect x="-18" y="0" width="36" height="3" fill="#6B4A2A" stroke="#3A2A0A" stroke-width="0.4"/>
+                                <line x1="-15" y1="0" x2="-15" y2="-3" stroke="#3A2A0A" stroke-width="0.5"/>
+                                <line x1="0" y1="0" x2="0" y2="-3" stroke="#3A2A0A" stroke-width="0.5"/>
+                                <line x1="15" y1="0" x2="15" y2="-3" stroke="#3A2A0A" stroke-width="0.5"/>
+                                <g transform="translate(0, 5)">
+                                    <path d="M-10,0 Q0,3 10,0 L8,5 L-8,5 Z" fill="#fff" stroke="#3A3A3A" stroke-width="0.4"/>
+                                    <rect x="-4" y="-5" width="8" height="5" fill="#A8341F"/>
+                                </g>
+                            </g>
+                            <!-- 高速公路（台 64 線在南岸） -->
+                            <g class="highway-south">
+                                <line x1="0" y1="285" x2="495" y2="285" stroke="#3A3A3A" stroke-width="3.5"/>
+                                <line x1="640" y1="285" x2="800" y2="285" stroke="#3A3A3A" stroke-width="3.5"/>
+                                <line x1="0" y1="285" x2="495" y2="285" stroke="#FFE066" stroke-width="0.6" stroke-dasharray="8 6"/>
+                                <line x1="640" y1="285" x2="800" y2="285" stroke="#FFE066" stroke-width="0.6" stroke-dasharray="8 6"/>
+                            </g>
+
+                            <!-- 河中：渡輪 + 貨輪 -->
+                            <g class="ferry-modern" transform="translate(160, 340)">
+                                <path d="M-22,2 Q0,8 22,2 L19,10 L-19,10 Z" fill="#1F3A5F" stroke="#0F1F35" stroke-width="0.7"/>
+                                <rect x="-14" y="-6" width="28" height="8" fill="#fff" stroke="#3A3A3A" stroke-width="0.5"/>
+                                <rect x="-10" y="-3" width="4" height="3" fill="#9DCFEF"/>
+                                <rect x="-4" y="-3" width="4" height="3" fill="#9DCFEF"/>
+                                <rect x="2" y="-3" width="4" height="3" fill="#9DCFEF"/>
+                                <rect x="8" y="-3" width="4" height="3" fill="#9DCFEF"/>
+                                <text x="0" y="9" text-anchor="middle" font-size="3" fill="#fff" font-weight="700">FERRY</text>
+                            </g>
+                            <g class="cargo" transform="translate(720, 380)">
+                                <path d="M-40,0 Q0,5 40,0 L36,11 L-36,11 Z" fill="#8E1E1E" stroke="#3A0A0A" stroke-width="0.8"/>
+                                <rect x="-28" y="-16" width="14" height="16" fill="#FFFFFF" stroke="#3A3A3A" stroke-width="0.6"/>
+                                <rect x="-25" y="-13" width="3" height="3" fill="#4A6B85"/>
+                                <rect x="-20" y="-13" width="3" height="3" fill="#4A6B85"/>
+                                <g>
+                                    <rect x="-10" y="-8" width="6" height="6" fill="#D4A032" stroke="#3A2A0A" stroke-width="0.4"/>
+                                    <rect x="-3" y="-8" width="6" height="6" fill="#3A7A8E" stroke="#0A2A3A" stroke-width="0.4"/>
+                                    <rect x="4" y="-8" width="6" height="6" fill="#A83A3A" stroke="#3A0A0A" stroke-width="0.4"/>
+                                    <rect x="11" y="-8" width="6" height="6" fill="#5A8A4A" stroke="#1A3A0A" stroke-width="0.4"/>
+                                    <rect x="18" y="-8" width="6" height="6" fill="#D4A032" stroke="#3A2A0A" stroke-width="0.4"/>
+                                    <rect x="25" y="-8" width="6" height="6" fill="#3A7A8E" stroke="#0A2A3A" stroke-width="0.4"/>
+                                </g>
+                            </g>
+                            <g class="sailboat" transform="translate(540, 360)">
+                                <path d="M-12,2 Q0,6 12,2 L10,8 L-10,8 Z" fill="#fff" stroke="#3A3A3A" stroke-width="0.5"/>
+                                <line x1="0" y1="2" x2="0" y2="-18" stroke="#3A3A3A" stroke-width="0.6"/>
+                                <path d="M0,-18 L0,-2 L10,-4 Z" fill="#fff" stroke="#1F3A5F" stroke-width="0.5"/>
+                            </g>
+
+                            <!-- 飛機軌跡 -->
+                            <g class="airplane-trail" stroke="#fff" stroke-width="0.7" stroke-dasharray="2 3" fill="none" opacity="0.55">
+                                <path d="M0,85 Q400,72 800,90"/>
+                            </g>
+
+                            <!-- 太陽 -->
+                            <circle cx="700" cy="55" r="20" fill="url(#sunGlow)"/>
+                            <circle cx="700" cy="55" r="13" fill="#FFD86E"/>
+
+                            <!-- 時代標籤 -->
+                            <g class="era-badge" transform="translate(36, 28)">
+                                <rect width="120" height="32" fill="rgba(31,58,95,0.88)" rx="2"/>
+                                <text x="60" y="14" text-anchor="middle" font-size="8" fill="#fff" letter-spacing="2">MODERN ERA</text>
+                                <text x="60" y="26" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">現代</text>
+                            </g>
+                        </g>
+
+                        <!-- ====================================================
+                             === 互動標記 + 指北針 + 視角說明 ============
+                             ==================================================== -->
+                        <!-- 觀音山 marker -->
+                        <g class="map-spot" data-spot="mountain" tabindex="0" role="button" aria-label="觀音山">
+                            <circle cx="200" cy="100" r="20" class="map-spot__ring"/>
+                            <circle cx="200" cy="100" r="9" class="map-spot__dot"/>
+                            <text x="200" y="76" text-anchor="middle" class="map-spot__label">觀音山</text>
+                        </g>
+
+                        <!-- 十三行遺址 marker（南岸八里河岸） -->
+                        <g class="map-spot" data-spot="site" tabindex="0" role="button" aria-label="十三行遺址">
+                            <circle cx="540" cy="268" r="22" class="map-spot__ring"/>
+                            <circle cx="540" cy="268" r="9" class="map-spot__dot"/>
+                            <text x="540" y="298" text-anchor="middle" class="map-spot__label">十三行遺址</text>
+                        </g>
+
+                        <!-- 出海口 marker -->
+                        <g class="map-spot" data-spot="estuary" tabindex="0" role="button" aria-label="淡水河出海口">
+                            <circle cx="720" cy="360" r="20" class="map-spot__ring"/>
+                            <circle cx="720" cy="360" r="9" class="map-spot__dot"/>
+                            <text x="720" y="338" text-anchor="middle" class="map-spot__label">出海口</text>
+                        </g>
+
+                        <!-- 視角說明標籤 -->
+                        <g transform="translate(180, 28)" class="viewangle-label">
+                            <rect width="180" height="22" fill="rgba(255,255,255,0.92)" stroke="#1F3A5F" stroke-width="0.6" rx="2"/>
+                            <text x="90" y="15" text-anchor="middle" font-size="9" fill="#1F3A5F" font-weight="700" letter-spacing="1.5">向南遠眺  ‧  LOOKING SOUTH</text>
+                        </g>
+
+                        <!-- 指北針（視角朝南，所以 S 朝上）-->
+                        <g transform="translate(740,420)" class="map-compass">
+                            <circle r="22" fill="#fff" stroke="#1F3A5F" stroke-width="1.2"/>
+                            <polygon points="0,-16 4,0 0,16 -4,0" fill="#1F3A5F"/>
+                            <text y="-25" text-anchor="middle" font-size="10" fill="#1F3A5F" font-weight="700">S</text>
+                            <text y="32" text-anchor="middle" font-size="9" fill="#666" font-weight="600">N</text>
+                        </g>
+                    </svg>
+
+                    <!-- Tooltip -->
+                    <div class="map-tooltip" role="tooltip" hidden>
+                        <span class="map-tooltip__era">史前環境</span>
+                        <h4 class="map-tooltip__title"></h4>
+                        <p class="map-tooltip__desc"></p>
+                    </div>
+                </div>
+
+                <!-- 時光滑桿 -->
+                <div class="time-slider" aria-label="時光滑桿">
+                    <div class="time-slider__track">
+                        <input id="timeRange" type="range" min="0" max="100" value="100" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100">
+                        <div class="time-slider__ticks" aria-hidden="true">
+                            <span data-era="史前">史前</span>
+                            <span data-era="清領">清領</span>
+                            <span data-era="日治">日治</span>
+                            <span data-era="現代">現代</span>
+                        </div>
+                    </div>
+                    <div class="time-slider__display">
+                        <span class="time-slider__year" id="timeYear">西元 2025 年</span>
+                        <span class="time-slider__era-label" id="timeEra">現代</span>
+                    </div>
+                </div>
+
+                <!-- ===== 教學文本：什麼是考古學？ ===== -->
+                <h3 class="mini-h">什麼是考古學？</h3>
+                <div class="lead-block">
+                    <span class="lead-block__eyebrow">WHAT IS ARCHAEOLOGY</span>
+                    <h4 class="lead-block__title">考古學，是「向土地提問」的一門學問</h4>
+                    <div class="lead-block__body">
+                        <p><strong>考古學（Archaeology）</strong>是一門透過挖掘、紀錄、分析<em>古代人類遺留下來的物質證據</em>，重建過去生活樣貌的科學。歷史學家依靠「文字」說故事，但對於沒有留下文字的史前社會，我們只能仰賴泥土底下那些被遺忘的器物、骨骸與柱洞。</p>
+                        <p>每一塊陶片、每一根燒過的木炭、每一顆小小的玻璃珠，都是<strong>千年前的人類寫給未來的訊息</strong>。考古學家的工作，就是學會閱讀這些訊息。</p>
+                    </div>
+                </div>
+
+                <div class="two-col">
+                    <div class="two-col__col">
+                        <p>考古學並不是「挖寶」。比起單一漂亮的文物，考古學家更在意一件器物「躺在哪一層土」、「附近還有什麼」、「土壤裡有什麼花粉」——因為這些<b>上下文（Context）</b>才是還原當時社會的關鍵。把一件文物從土裡單獨抽走，就像把一句話從整本書裡撕走，意義就消失了。</p>
+                        <p>這也是為什麼考古發掘必須像外科手術一樣，一公分一公分慢慢清，並用照片、繪圖、座標一筆筆紀錄下來，過程往往一座遺址要工作好幾十年。</p>
+                    </div>
+                    <div class="two-col__col">
+                        <p>研究方法上，考古學是<b>跨學科</b>的：要懂地層學、人類學、化學（碳十四定年）、植物學（花粉分析）、動物學（骨頭辨識）、甚至遺傳學。一座聚落遺址背後，是十幾位專家的合作。</p>
+                        <p>透過這些方法，我們才知道十三行人吃什麼、住在哪、活到幾歲、得過什麼病、與誰交易、又信仰什麼。考古學讓「不會說話的土壤」重新發聲。</p>
+                    </div>
+                </div>
+
+                <!-- 考古學家的工具 -->
+                <h3 class="mini-h">考古學家的隨身工具</h3>
+                <div class="know-grid cols-3">
+                    <article class="know-card">
+                        <div class="know-card__no">TOOL · 01</div>
+                        <h4 class="know-card__title">手鏟與毛刷</h4>
+                        <div class="know-card__body">
+                            <p>最具代表性的工具。<b>手鏟</b>用來一層層刮除土壤，<b>毛刷</b>則用來清理文物表面，避免破壞細節。每次只挖 5–10 公分。</p>
+                        </div>
+                    </article>
+                    <article class="know-card">
+                        <div class="know-card__no">TOOL · 02</div>
+                        <h4 class="know-card__title">方格網與測量繩</h4>
+                        <div class="know-card__body">
+                            <p>把遺址分成 <b>1m × 1m 的方格</b>，每一件文物都會記錄它在哪個方格、第幾公分深，這就是它的「住址」。</p>
+                        </div>
+                    </article>
+                    <article class="know-card">
+                        <div class="know-card__no">TOOL · 03</div>
+                        <h4 class="know-card__title">篩網</h4>
+                        <div class="know-card__body">
+                            <p>把挖出來的土倒進<b>細網篩</b>，連米粒大小的玻璃珠、魚骨、種子都不放過——這是發現小文物的關鍵。</p>
+                        </div>
+                    </article>
+                    <article class="know-card">
+                        <div class="know-card__no">TOOL · 04</div>
+                        <h4 class="know-card__title">紀錄本與相機</h4>
+                        <div class="know-card__body">
+                            <p>「沒有紀錄就沒有挖過」是考古學第一守則。<b>剖面圖、平面圖、照片、座標</b>缺一不可，因為發掘是<em>不可逆</em>的破壞。</p>
+                        </div>
+                    </article>
+                    <article class="know-card">
+                        <div class="know-card__no">TOOL · 05</div>
+                        <h4 class="know-card__title">碳十四（C¹⁴）定年</h4>
+                        <div class="know-card__body">
+                            <p>把<b>木炭、骨頭、貝殼</b>送進實驗室，測量碳同位素衰變比例，誤差約 ±50 年，是考古學最常用的「時光尺」。</p>
+                        </div>
+                    </article>
+                    <article class="know-card">
+                        <div class="know-card__no">TOOL · 06</div>
+                        <h4 class="know-card__title">地質雷達 GPR</h4>
+                        <div class="know-card__body">
+                            <p>現代考古的「透視眼」：發射電磁波探測<b>地底下的結構異常</b>，可以在不開挖的情況下，先預測哪裡有遺跡。</p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 十三行遺址的發現故事 -->
+                <h3 class="mini-h">十三行遺址的發現故事</h3>
+                <div class="lead-block">
+                    <span class="lead-block__eyebrow">HOW IT WAS FOUND　·　遺址檔案</span>
+                    <h4 class="lead-block__title">一場飛機降落，意外揭開了千年聚落的祕密</h4>
+                    <div class="lead-block__body">
+                        <p>1955 年，一架空軍飛機飛越淡水河口南岸的觀音山時，飛行員發現<em>羅盤異常擺動</em>。地質學家<strong>林朝棨</strong>教授前往調查，在八里挖子尾的田野裡撿到許多陶片與煉鐵爐渣——這成為十三行遺址被科學界注意的開端。</p>
+                        <p>1957 年，<strong>石璋如、林朝棨</strong>等學者進行第一次正式發掘。後續長達 30 餘年的搶救考古，挖出大量陶器、鐵器、玻璃珠、墓葬與柱洞，確認這裡是台灣<strong>鐵器時代</strong>最完整的聚落之一。</p>
+                        <p>1989 年，因汙水處理廠工程，搶救考古再度啟動，最終在原址旁興建<strong>十三行博物館</strong>，於 2003 年開館。今天我們之所以還能讀到這座聚落的故事，正是因為許多人在土地與時間賽跑。</p>
+                    </div>
+                </div>
+
+                <!-- 遺址歷史時間軸 -->
+                <h3 class="mini-h">遺址發現大事紀</h3>
+                <div class="timeline">
+                    <div class="timeline__item">
+                        <span class="timeline__year">距今 1800–500 年前</span>
+                        <h5 class="timeline__title">十三行人在此生活</h5>
+                        <p class="timeline__desc">屬於台灣鐵器時代晚期文化。聚落沿淡水河口南岸而建，與海外進行貿易、煉鐵製陶，發展出獨特的文化樣貌。</p>
+                    </div>
+                    <div class="timeline__item">
+                        <span class="timeline__year">1955 年</span>
+                        <h5 class="timeline__title">羅盤異常事件</h5>
+                        <p class="timeline__desc">空軍飛機飛越觀音山時羅盤受到磁場干擾，地質學家林朝棨前往調查，意外在田野中撿到大量陶片與鐵渣。</p>
+                    </div>
+                    <div class="timeline__item">
+                        <span class="timeline__year">1957 年</span>
+                        <h5 class="timeline__title">第一次正式發掘</h5>
+                        <p class="timeline__desc">由石璋如、林朝棨主持，初步確認此處為一處重要的史前聚落遺址，命名為「十三行遺址」。</p>
+                    </div>
+                    <div class="timeline__item">
+                        <span class="timeline__year">1988 年</span>
+                        <h5 class="timeline__title">汙水廠工程衝擊</h5>
+                        <p class="timeline__desc">八里汙水處理廠選址與遺址重疊，引發全國學界與社會輿論關注，啟動大規模搶救考古，「保留遺址」聲浪高漲。</p>
+                    </div>
+                    <div class="timeline__item">
+                        <span class="timeline__year">1991 年</span>
+                        <h5 class="timeline__title">列為國家二級古蹟</h5>
+                        <p class="timeline__desc">經內政部公告為國家二級古蹟（現為國定遺址），確立其文化資產地位，並規劃部分區域永久保存。</p>
+                    </div>
+                    <div class="timeline__item">
+                        <span class="timeline__year">2003 年 4 月 24 日</span>
+                        <h5 class="timeline__title">十三行博物館開館</h5>
+                        <p class="timeline__desc">由建築師<b>姚仁喜</b>設計，以「考古」、「海洋」、「八角」為意象，並刻意傾斜量體向考古學家致敬，成為台灣第一座地方型考古主題博物館。</p>
+                    </div>
+                </div>
+
+                <!-- 為什麼叫十三行？ -->
+                <div class="tip-box">
+                    <div class="tip-box__icon">i</div>
+                    <div>
+                        <div class="tip-box__title">為什麼叫「十三行」？</div>
+                        <div class="tip-box__body">
+                            「十三行」是<b>地名</b>，不是 13 棟房子！清代時，此地是淡水河口的小聚落，相傳有「十三行郊」（十三家洋行）在此進行兩岸貿易。考古學界沿用地名稱呼當地遺址，於是這座千年前的史前聚落，便有了一個來自清代商業的名字。
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 數據資訊條 -->
+                <div class="data-strip">
+                    <div class="data-strip__cell">
+                        <span class="data-strip__num">1800<small> 年</small></span>
+                        <span class="data-strip__label">距今最早年代</span>
+                    </div>
+                    <div class="data-strip__cell">
+                        <span class="data-strip__num">500<small> 年</small></span>
+                        <span class="data-strip__label">距今最晚年代</span>
+                    </div>
+                    <div class="data-strip__cell">
+                        <span class="data-strip__num">8<small> 公頃</small></span>
+                        <span class="data-strip__label">遺址面積</span>
+                    </div>
+                    <div class="data-strip__cell">
+                        <span class="data-strip__num">200+</span>
+                        <span class="data-strip__label">出土墓葬數</span>
+                    </div>
+                </div>
+
+                <!-- 淡水河口的史前環境 -->
+                <h3 class="mini-h">千年前的淡水河口：他們生活的地方</h3>
+                <div class="two-col">
+                    <div class="two-col__col">
+                        <p>距今約 1500 年前的淡水河口，比現在更<b>溫暖、潮濕</b>。河水豐沛地注入海洋，潮汐帶來大量養分，沿岸形成<b>紅樹林與河口濕地</b>，是各種魚類、貝類、水鳥的天堂。十三行人選在這個南岸的台地上定居，並不是偶然——他們選擇了一個食物自動送上門的位置。</p>
+                        <p>背後的<b>觀音山</b>則提供另一種資源：山上的<b>安山岩</b>是製作磨製石器的好材料，山林中的鹿、山羌也是重要的肉食來源。一山、一河、一海，構成了十三行人的世界。</p>
+                    </div>
+                    <div class="two-col__col">
+                        <p>考古學家透過分析遺址中出土的<b>貝塚、魚骨、獸骨</b>，已能還原當時的飲食結構：以<b>魚貝為主</b>，搭配少量鹿、山豬，並可能種植小米、薯類作為輔助糧食。</p>
+                        <p>有趣的是，在遺址中還發現許多來自<b>外地的舶來品</b>：中國的銅鏡、唐宋錢幣、東南亞風格的玻璃珠……顯示這座聚落並不是與世隔絕的孤島，而是<em>南島語族海洋貿易網的一個節點</em>。</p>
+                    </div>
+                </div>
+
+                <div class="pull-quote">
+                    <p class="pull-quote__text">考古學家不是在挖過去，而是在替過去說話。我們挖出來的不是文物，是一個又一個被遺忘的家。</p>
+                    <p class="pull-quote__cite">— 改寫自台灣考古學家對遺址工作的描述</p>
+                </div>
+
+                <!-- 先猜猜看（模糊揭示） -->
+                <h3 class="mini-h">先猜猜看：你眼中的十三行人</h3>
+                <p style="font-size:13.5px;color:var(--c-text-soft);margin-bottom:12px;letter-spacing:var(--ls-wide);">
+                    在揭示答案前，<b style="color:var(--c-indigo);">先自己想想看</b>。研究指出，<em style="font-style:normal;background:linear-gradient(transparent 60%, rgba(184,212,232,.5) 60%);padding:0 2px;">主動預測再對答案</em>，學習效果會比直接看答案高出 2 倍。
+                </p>
+
+                <div class="spoiler">
+                    <span class="spoiler__label">GUESS · 01</span>
+                    <h4 class="spoiler__q">十三行人最常吃的食物，主要來自哪裡？</h4>
+                    <div class="spoiler__answer" role="button" tabindex="0" aria-label="點擊揭示答案">
+                        <div class="spoiler__answer-content">
+                            <b>答案：海洋與河口（魚類、貝類）。</b>遺址中堆積了大量<em>貝塚</em>，估計約有 <b>70%</b> 的肉類蛋白質來自水中。常見種類包括蜆、文蛤、烏魚、鯔魚。陸上則靠少量鹿、山豬補充，植物方面可能種植小米、薯類。十三行人雖然會煉鐵、製陶，但他們本質上是一群<em>「面向海洋」</em>的人。
+                        </div>
+                    </div>
+                    <p class="spoiler__hint">提示：他們的家就蓋在淡水河口邊。</p>
+                </div>
+
+                <div class="spoiler">
+                    <span class="spoiler__label">GUESS · 02</span>
+                    <h4 class="spoiler__q">十三行遺址有多大？大約等於幾座國小校園？</h4>
+                    <div class="spoiler__answer" role="button" tabindex="0" aria-label="點擊揭示答案">
+                        <div class="spoiler__answer-content">
+                            <b>答案：約 8 公頃，相當於 <em>10 座國小操場</em> 的面積。</b>但這只是目前已確認的範圍，學界推測<em>原始聚落可能更大</em>，部分區域已因汙水處理廠工程或河岸侵蝕而消失。十三行不是一個小村落，而是一座<b>具備手工業（煉鐵、製陶）、貿易與葬地</b>的完整聚落。
+                        </div>
+                    </div>
+                    <p class="spoiler__hint">提示：你可以從遺址面積數據區猜出來。</p>
+                </div>
+
+                <div class="spoiler">
+                    <span class="spoiler__label">GUESS · 03</span>
+                    <h4 class="spoiler__q">為什麼出土的人骨大多很矮？平均身高是多少？</h4>
+                    <div class="spoiler__answer" role="button" tabindex="0" aria-label="點擊揭示答案">
+                        <div class="spoiler__answer-content">
+                            <b>答案：男性平均約 <em>158–162 公分</em>、女性約 <em>148–152 公分</em>。</b>主要原因有三：① 史前營養結構與現代人不同；② 漁獵採集生活對<b>身高基因</b>沒有偏好；③ 鐵器時代的勞動強度高，孩童發育期常面臨壓力。<em>「矮」不代表體質不好</em>——他們可能比現代人更耐力、更靈巧。
+                        </div>
+                    </div>
+                    <p class="spoiler__hint">提示：飲食與生活型態是關鍵。</p>
+                </div>
+
+                <!-- 考古學家手風琴 FAQ -->
+                <h3 class="mini-h">大家最想問考古學家的 5 個問題（點擊展開）</h3>
+                <div class="accordion" id="archFaq">
+                    <div class="accordion__item">
+                        <button type="button" class="accordion__head" aria-expanded="false">
+                            <span class="accordion__num">Q1</span>
+                            <span class="accordion__q">一個遺址要挖多久才挖得完？</span>
+                            <span class="accordion__icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion__body">
+                            <div class="accordion__content">
+                                <p>答案是：<b>幾乎永遠挖不完</b>。十三行遺址從 <em>1957 年</em>開始挖，到 <em>1992 年</em>大規模搶救考古結束，前後超過 35 年，但仍有大片區域尚未發掘。</p>
+                                <p>考古學家不會「一次把整座遺址挖光」，因為發掘是<b>不可逆</b>的破壞。一般會選擇有研究目標、或受工程威脅的區域進行<em>計畫性發掘</em>，其餘區域留給未來技術更先進的世代。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion__item">
+                        <button type="button" class="accordion__head" aria-expanded="false">
+                            <span class="accordion__num">Q2</span>
+                            <span class="accordion__q">考古學家可以把文物帶回家嗎？</span>
+                            <span class="accordion__icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion__body">
+                            <div class="accordion__content">
+                                <p><b>絕對不行。</b>根據《文化資產保存法》，所有出土文物屬於<em>國家所有</em>，不能私自帶走、買賣或贈送。出土文物必須登記造冊、送回研究機構或博物館典藏。</p>
+                                <p>如果你在野外撿到疑似古物，應該<b>立刻通報文化局或當地警察</b>，並記下發現位置——這跟挖到一樣重要，因為「位置」本身就是研究線索。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion__item">
+                        <button type="button" class="accordion__head" aria-expanded="false">
+                            <span class="accordion__num">Q3</span>
+                            <span class="accordion__q">為什麼考古學家用的是「牙刷」而不是鏟子？</span>
+                            <span class="accordion__icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion__body">
+                            <div class="accordion__content">
+                                <p>遠處看，考古學家會用小手鏟挖；但接近文物時，他們會切換成<b>毛刷、牙刷、甚至吸管</b>。原因是：</p>
+                                <p>① 史前文物（如陶片、骨頭）<em>非常脆弱</em>，用力一刮就會留下傷痕，破壞分析價值；② 文物表面可能殘留<em>殘食、煙燻、顏料</em>等微痕跡，這些都是研究重點；③ 越精細的工具，越能保住文物與土壤的「<b>上下文關係</b>」。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion__item">
+                        <button type="button" class="accordion__head" aria-expanded="false">
+                            <span class="accordion__num">Q4</span>
+                            <span class="accordion__q">沒挖到金銀珠寶，那挖到的東西到底有什麼價值？</span>
+                            <span class="accordion__icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion__body">
+                            <div class="accordion__content">
+                                <p>對考古學家來說，<b>一塊不起眼的陶片，價值遠遠超過一枚金幣</b>。原因是：考古學的目的不是「收藏」，而是「<em>重建過去</em>」。一片陶片可以告訴我們：</p>
+                                <p>① 當時人們用什麼煮食物（殘食分析）；② 陶器來自本地還是進口（成分分析）；③ 製作工藝水準；④ 與其他遺址的文化關聯。<b>陶片是「過去的硬碟」</b>，金幣只是裝飾品，前者承載資訊量遠遠更高。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion__item">
+                        <button type="button" class="accordion__head" aria-expanded="false">
+                            <span class="accordion__num">Q5</span>
+                            <span class="accordion__q">為什麼考古學家知道土層哪一年的？</span>
+                            <span class="accordion__icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="accordion__body">
+                            <div class="accordion__content">
+                                <p>主要靠三種方法搭配使用：</p>
+                                <p>① <b>地層學原理</b>：原則上，<em>愈深的土愈古老</em>（除非有後人擾動）。挖剖面就像翻書，一層一層往下讀。</p>
+                                <p>② <b>碳十四定年</b>：把出土的木炭、骨頭送進實驗室，測量 C¹⁴ 衰變比例，可以得到 <em>±50 年內</em> 的年代。</p>
+                                <p>③ <b>標誌性文物</b>：某些陶器樣式、銅幣，只在特定年代出現。看到它就像看到「<em>時代浮水印</em>」，可以快速判斷。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== 子單元 1-2：奇特的房子（重點） ===== -->
+            <section id="sub-1-2" class="sub-section sub-section--feature" aria-labelledby="sub-1-2-title">
+                <header class="sub-section__head">
+                    <span class="sub-section__index">1-2</span>
+                    <div>
+                        <h2 id="sub-1-2-title" class="sub-section__title">奇特的房子</h2>
+                        <p class="sub-section__sub">為什麼十三行人要把家蓋在「柱子」上？讓我們拆解這座千年建築。</p>
+                    </div>
+                    <span class="sub-section__time">15 min</span>
+                </header>
+
+                <div class="house-lab">
+
+                    <!-- 左：3D 互動建築 SVG -->
+                    <div class="house-stage" id="houseStage" role="region" aria-label="干欄式建築互動模型">
+                        <div class="house-stage__hint">
+                            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                                <path d="M3 12h12M9 6l-6 6 6 6M15 18l6-6-6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>拖曳旋轉．滑入部位查看解析</span>
+                        </div>
+
+                        <div class="house-3d" id="house3D">
+                            <svg viewBox="0 0 520 520" class="house-svg" role="img" aria-label="干欄式建築構造解析">
+                                <defs>
+                                    <linearGradient id="roofGrad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#7A5A3A"/>
+                                        <stop offset="100%" stop-color="#3D2A18"/>
+                                    </linearGradient>
+                                    <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#D9C8A8"/>
+                                        <stop offset="100%" stop-color="#A88A5C"/>
+                                    </linearGradient>
+                                    <linearGradient id="pillarGrad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#6B4A2A"/>
+                                        <stop offset="100%" stop-color="#2E1D0E"/>
+                                    </linearGradient>
+                                    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                                        <feGaussianBlur stdDeviation="6" result="b"/>
+                                        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                                    </filter>
+                                </defs>
+
+                                <!-- 地面陰影 -->
+                                <ellipse cx="260" cy="470" rx="220" ry="22" fill="#000" opacity="0.18"/>
+
+                                <!-- 屋頂 part:roof -->
+                                <g class="house-part" data-part="roof" tabindex="0" role="button" aria-label="屋頂">
+                                    <!-- 茅草屋頂 -->
+                                    <polygon points="260,40 90,210 430,210" fill="url(#roofGrad)" stroke="#2A1A0A" stroke-width="1.5"/>
+                                    <!-- 屋頂紋路 -->
+                                    <g stroke="#1F1208" stroke-width="0.8" opacity="0.55" fill="none">
+                                        <line x1="260" y1="50" x2="115" y2="205"/>
+                                        <line x1="260" y1="60" x2="140" y2="200"/>
+                                        <line x1="260" y1="70" x2="165" y2="195"/>
+                                        <line x1="260" y1="80" x2="190" y2="190"/>
+                                        <line x1="260" y1="90" x2="215" y2="185"/>
+                                        <line x1="260" y1="50" x2="405" y2="205"/>
+                                        <line x1="260" y1="60" x2="380" y2="200"/>
+                                        <line x1="260" y1="70" x2="355" y2="195"/>
+                                        <line x1="260" y1="80" x2="330" y2="190"/>
+                                        <line x1="260" y1="90" x2="305" y2="185"/>
+                                    </g>
+                                    <!-- 屋簷 -->
+                                    <polygon points="85,205 435,205 415,225 105,225" fill="#2A1A0A"/>
+                                </g>
+
+                                <!-- 牆面（居住空間） part:wall -->
+                                <g class="house-part" data-part="wall" tabindex="0" role="button" aria-label="居住空間">
+                                    <polygon points="140,225 380,225 365,330 155,330" fill="url(#wallGrad)" stroke="#6B4A2A" stroke-width="1.5"/>
+                                    <!-- 木板紋 -->
+                                    <g stroke="#6B4A2A" stroke-width="0.8" opacity="0.6">
+                                        <line x1="180" y1="225" x2="175" y2="330"/>
+                                        <line x1="220" y1="225" x2="218" y2="330"/>
+                                        <line x1="260" y1="225" x2="260" y2="330"/>
+                                        <line x1="300" y1="225" x2="302" y2="330"/>
+                                        <line x1="340" y1="225" x2="345" y2="330"/>
+                                    </g>
+                                    <!-- 窗戶 -->
+                                    <rect x="200" y="250" width="35" height="40" fill="#1F1208" rx="2"/>
+                                    <rect x="285" y="250" width="35" height="40" fill="#1F1208" rx="2"/>
+                                    <!-- 門 -->
+                                    <rect x="245" y="285" width="30" height="45" fill="#1F1208" rx="2"/>
+                                </g>
+
+                                <!-- 高架柱 part:pillar -->
+                                <g class="house-part" data-part="pillar" tabindex="0" role="button" aria-label="高架柱">
+                                    <rect x="160" y="330" width="22" height="120" fill="url(#pillarGrad)" rx="3"/>
+                                    <rect x="240" y="330" width="22" height="120" fill="url(#pillarGrad)" rx="3"/>
+                                    <rect x="320" y="330" width="22" height="120" fill="url(#pillarGrad)" rx="3"/>
+                                    <!-- 橫梁 -->
+                                    <rect x="150" y="330" width="220" height="10" fill="#3D2A18"/>
+                                    <!-- 柱礎石 -->
+                                    <ellipse cx="171" cy="455" rx="18" ry="6" fill="#6E6E6E"/>
+                                    <ellipse cx="251" cy="455" rx="18" ry="6" fill="#6E6E6E"/>
+                                    <ellipse cx="331" cy="455" rx="18" ry="6" fill="#6E6E6E"/>
+                                </g>
+
+                                <!-- 階梯 part:stair -->
+                                <g class="house-part" data-part="stair" tabindex="0" role="button" aria-label="登屋階梯">
+                                    <polygon points="380,340 440,460 470,460 410,340" fill="#6B4A2A" stroke="#3D2A18" stroke-width="1"/>
+                                    <line x1="395" y1="370" x2="425" y2="370" stroke="#3D2A18" stroke-width="2"/>
+                                    <line x1="405" y1="395" x2="435" y2="395" stroke="#3D2A18" stroke-width="2"/>
+                                    <line x1="415" y1="420" x2="445" y2="420" stroke="#3D2A18" stroke-width="2"/>
+                                    <line x1="425" y1="445" x2="455" y2="445" stroke="#3D2A18" stroke-width="2"/>
+                                </g>
+
+                                <!-- 部位指示線（hover 時顯示） -->
+                                <g class="part-callouts" aria-hidden="true">
+                                    <g class="callout" data-for="roof">
+                                        <line x1="260" y1="120" x2="90" y2="90" stroke="#1F3A5F" stroke-width="1" stroke-dasharray="3 3"/>
+                                        <circle cx="90" cy="90" r="4" fill="#1F3A5F"/>
+                                        <text x="80" y="80" text-anchor="end" fill="#1F3A5F" font-size="13" font-weight="600">茅草屋頂</text>
+                                    </g>
+                                    <g class="callout" data-for="wall">
+                                        <line x1="260" y1="275" x2="450" y2="275" stroke="#1F3A5F" stroke-width="1" stroke-dasharray="3 3"/>
+                                        <circle cx="450" cy="275" r="4" fill="#1F3A5F"/>
+                                        <text x="460" y="280" fill="#1F3A5F" font-size="13" font-weight="600">居住層</text>
+                                    </g>
+                                    <g class="callout" data-for="pillar">
+                                        <line x1="200" y1="400" x2="60" y2="430" stroke="#1F3A5F" stroke-width="1" stroke-dasharray="3 3"/>
+                                        <circle cx="60" cy="430" r="4" fill="#1F3A5F"/>
+                                        <text x="50" y="425" text-anchor="end" fill="#1F3A5F" font-size="13" font-weight="600">高架木柱</text>
+                                    </g>
+                                    <g class="callout" data-for="stair">
+                                        <line x1="440" y1="420" x2="500" y2="430" stroke="#1F3A5F" stroke-width="1" stroke-dasharray="3 3"/>
+                                        <circle cx="500" cy="430" r="4" fill="#1F3A5F"/>
+                                        <text x="495" y="450" text-anchor="end" fill="#1F3A5F" font-size="13" font-weight="600">登屋階梯</text>
+                                    </g>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <!-- 旋轉控制 -->
+                        <div class="house-controls" role="group" aria-label="模型控制">
+                            <button class="ctrl-btn" data-rotate="left" type="button" aria-label="向左旋轉">
+                                <svg viewBox="0 0 24 24" width="18" height="18"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                            <button class="ctrl-btn" data-rotate="reset" type="button" aria-label="重置視角">
+                                <svg viewBox="0 0 24 24" width="18" height="18"><path d="M21 12a9 9 0 1 1-3-6.7L21 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 3v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                            <button class="ctrl-btn" data-rotate="right" type="button" aria-label="向右旋轉">
+                                <svg viewBox="0 0 24 24" width="18" height="18"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- 右：資訊卡片 -->
+                    <aside class="info-panel" id="infoPanel" aria-live="polite">
+                        <div class="info-card info-card--default" data-info="default">
+                            <span class="info-card__eyebrow">CONSTRUCTION ANALYSIS</span>
+                            <h3 class="info-card__title">干欄式建築</h3>
+                            <p class="info-card__lead">將滑鼠移到左側建築的不同部位，了解十三行人如何用木頭與智慧蓋出一座能防潮、避獸、抗洪的家。</p>
+                            <div class="info-card__stats">
+                                <div><b>≈ 2.5m</b><span>離地高度</span></div>
+                                <div><b>4–6</b><span>木柱數量</span></div>
+                                <div><b>1500+</b><span>年前出現</span></div>
+                            </div>
+                        </div>
+
+                        <div class="info-card" data-info="roof" hidden>
+                            <span class="info-card__eyebrow">PART 01　・　ROOF</span>
+                            <h3 class="info-card__title">茅草屋頂</h3>
+                            <p class="info-card__lead">陡峭的屋頂設計，是為了讓淡水河口豐沛的雨水能夠快速滑落，避免屋頂浸水腐爛。</p>
+                            <ul class="info-card__list">
+                                <li><b>材料</b>：茅草、蘆葦、竹條捆綁固定。</li>
+                                <li><b>角度</b>：約 45°–60°，有利於排水。</li>
+                                <li><b>功能</b>：隔熱、防雨、通風散煙。</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card" data-info="wall" hidden>
+                            <span class="info-card__eyebrow">PART 02　・　LIVING</span>
+                            <h3 class="info-card__title">居住層</h3>
+                            <p class="info-card__lead">高架在木柱之上的主要生活空間，內部以竹編或木板隔出睡眠區與起居區。</p>
+                            <ul class="info-card__list">
+                                <li><b>材料</b>：木板、竹片、藤條編織。</li>
+                                <li><b>格局</b>：開放式空間，方便家族同住。</li>
+                                <li><b>窗戶</b>：對流設計，調節河口濕氣。</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card" data-info="pillar" hidden>
+                            <span class="info-card__eyebrow">PART 03　・　PILLAR</span>
+                            <h3 class="info-card__title">高架木柱</h3>
+                            <p class="info-card__lead">將整個房子抬離地面，是十三行干欄式建築最具代表性的智慧設計。</p>
+                            <ul class="info-card__list">
+                                <li><b>防潮</b>：避免淡水河口的潮濕侵蝕。</li>
+                                <li><b>避洪</b>：颱風、季節性洪水來臨時保護家人。</li>
+                                <li><b>避獸</b>：阻絕蛇、鼠等動物進入屋內。</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card" data-info="stair" hidden>
+                            <span class="info-card__eyebrow">PART 04　・　STAIR</span>
+                            <h3 class="info-card__title">登屋階梯</h3>
+                            <p class="info-card__lead">由整塊原木刻鑿出階梯狀凹痕，是進出干欄式房屋的唯一通道，晚上甚至可以收起。</p>
+                            <ul class="info-card__list">
+                                <li><b>形式</b>：獨木梯（Notched Log）。</li>
+                                <li><b>安全</b>：夜間收起可防外敵入侵。</li>
+                                <li><b>象徵</b>：家屋與外界的界線。</li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+
+                <!-- 構造科學原理摘要 -->
+                <div class="science-grid">
+                    <article class="science-card">
+                        <div class="science-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 18l9-12 9 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 18v-4h10v4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                        <h4>結構力學</h4>
+                        <p>三角形屋頂與木柱組成穩定結構，能承受台灣常見的颱風橫向風力。</p>
+                    </article>
+                    <article class="science-card">
+                        <div class="science-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3v18M5 9h14M5 15h14" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                        <h4>環境適應</h4>
+                        <p>離地設計適應河口濕地，並利用屋頂自然通風散熱，是早期生態建築。</p>
+                    </article>
+                    <article class="science-card">
+                        <div class="science-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                        <h4>時代意義</h4>
+                        <p>反映十三行人對自然的理解，也是台灣南島語族建築傳統的重要見證。</p>
+                    </article>
+                </div>
+
+                <div class="divider">DEEP DIVE　·　深度教學</div>
+
+                <!-- 干欄式建築的歷史 -->
+                <h3 class="mini-h">什麼是「干欄式建築」？</h3>
+                <div class="lead-block">
+                    <span class="lead-block__eyebrow">PILE DWELLING　·　干欄式建築</span>
+                    <h4 class="lead-block__title">把家蓋在「腳」上，是人類最古老的智慧之一</h4>
+                    <div class="lead-block__body">
+                        <p><strong>干欄式建築（Pile Dwelling）</strong>是一種把<em>居住空間架高於地面</em>的建築形式，又稱「樁柱屋」、「高腳屋」、「欄杆式建築」。「干欄」一詞最早見於中國古代典籍《魏書》與《北史》，用來描述南方民族「依樹積木以居其上」的生活方式。</p>
+                        <p>這種建築並非台灣專屬，而是廣泛分布於<strong>東亞與東南亞</strong>潮濕地區的共同建築智慧。從中國雲南、越南、寮國、印尼蘇拉威西，到台灣的史前文化與部分原住民族，都能看見它的身影。它的核心精神只有一句話：<strong>讓建築與大地之間，保留一段呼吸的空氣。</strong></p>
+                    </div>
+                </div>
+
+                <!-- 為什麼要架高？六大原因（翻牌卡） -->
+                <h3 class="mini-h">為什麼要把家「架起來」？六大原因（點卡片翻面）</h3>
+                <p style="font-size:13.5px;color:var(--c-text-soft);margin-bottom:8px;letter-spacing:var(--ls-wide);">
+                    <b style="color:var(--c-indigo);">提示：</b>每張卡片的<em style="font-style:normal;background:linear-gradient(transparent 60%, rgba(184,212,232,.5) 60%);padding:0 2px;">正面是「結論」，背面是「科學原理」</em>，點擊卡片翻面查看完整解析。
+                </p>
+                <div class="flip-grid" data-flipgrid>
+                    <!-- 卡 1 -->
+                    <div class="flip-card" tabindex="0" role="button" aria-label="翻面查看詳細原因">
+                        <div class="flip-card__inner">
+                            <div class="flip-card__face flip-card__front">
+                                <div class="flip-card__no">01</div>
+                                <h4 class="flip-card__title">防潮防霉</h4>
+                                <p class="flip-card__hint-line">河口濕氣重，地面木頭容易腐爛——他們把家抬高 2 公尺。</p>
+                                <div class="flip-card__cta">
+                                    <span>查看原理</span>
+                                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M3 12a9 9 0 1 0 3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 3v6h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                            <div class="flip-card__face flip-card__back">
+                                <h4 class="flip-card__back-title">SCIENCE　·　防潮原理</h4>
+                                <p class="flip-card__back-text">
+                                    淡水河口地下水位高，雨季時地面長期潮濕。木材在含水率 <b>超過 20%</b> 時就會迅速腐朽、滋生黴菌。離地 <b>1.5–2.5 公尺</b> 後，柱腳與地面之間形成<b>通風層</b>，讓濕氣不再直接接觸主體結構。
+                                </p>
+                                <div class="flip-card__cta">
+                                    <span>翻回正面</span>
+                                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M21 12a9 9 0 1 1-3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M21 3v6h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 卡 2 -->
+                    <div class="flip-card" tabindex="0" role="button" aria-label="翻面查看詳細原因">
+                        <div class="flip-card__inner">
+                            <div class="flip-card__face flip-card__front">
+                                <div class="flip-card__no">02</div>
+                                <h4 class="flip-card__title">避水避洪</h4>
+                                <p class="flip-card__hint-line">颱風來了水會淹？讓水從「下方」流走就好。</p>
+                                <div class="flip-card__cta">
+                                    <span>查看原理</span>
+                                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M3 12a9 9 0 1 0 3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 3v6h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                            <div class="flip-card__face flip-card__back">
+                                <h4 class="flip-card__back-title">SCIENCE　·　避洪原理</h4>
+                                <p class="flip-card__back-text">
+                                    河口聚落最怕颱風與季節性洪水。架高設計讓<b>洪水從房屋下方流過</b>，不會淹進居住層。考古發現十三行人選址偏好<em>河階台地</em>，加上干欄高度，等於做了「雙重防洪」。
+                                </p>
+                                <div class="flip-card__cta">
+                                    <span>翻回正面</span>
+                                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M21 12a9 9 0 1 1-3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M21 3v6h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 卡 3 -->
+                    <div class="flip-card" tabindex="0" role="button" aria-label="翻面查看詳細原因">
+                        <div class="flip-card__inner">
+                            <div class="flip-card__face flip-card__front">
+                                <div class="flip-card__no">03</div>
+                                <h4 class="flip-card__title">防蟲防獸</h4>
+                                <p class="flip-card__hint-line">蛇、鼠、白蟻爬不上來——還可加裝「擋鼠板」。</p>
+                                <div class="flip-card__cta">
+                                    <span>查看原理</span>
+                                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M3 12a9 9 0 1 0 3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 3v6h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                            <div class="flip-card__face flip-card__back">
+                                <h4 class="flip-card__back-title">SCIENCE　·　防獸原理</h4>
+                                <p class="flip-card__back-text">
+                                    動物攀爬需要<b>連續摩擦面</b>。垂直的圓木柱表面光滑，蛇、鼠難以攀爬。某些干欄文化還會在柱上加裝<em>圓盤狀擋鼠板</em>，讓動物碰到後就掉下來，這在民族學上叫「<b>防鼠盤</b>」。
+                                </p>
+                                <div class="flip-card__cta">
+                                    <span>翻回正面</span>
+                                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M21 12a9 9 0 1 1-3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M21 3v6h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 卡 4 -->
+                    <div class="flip-card" tabindex="0" role="button" aria-label="翻面查看詳細原因">
+                        <div class="flip-card__inner">
+                            <div class="flip-card__face flip-card__front">
+                                <div class="flip-card__no">04</div>
+                                <h4 class="flip-card__title">通風散熱</h4>
+                                <p class="flip-card__hint-line">地板下空氣自由流動，等於免費的天然冷氣。</p>
+                                <div class="flip-card__cta">
+                                    <span>查看原理</span>
+                                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M3 12a9 9 0 1 0 3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 3v6h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                            <div class="flip-card__face flip-card__back">
+                                <h4 class="flip-card__back-title">SCIENCE　·　散熱原理</h4>
+                                <p class="flip-card__back-text">
+                                    熱空氣比冷空氣輕、會往上升。當<b>地板下方有開放氣流</b>，加上屋頂可排出室內熱氣，便會形成<em>自然對流</em>（俗稱「<b>煙囪效應</b>」），實測可讓室內降溫 <b>3–5°C</b>。
+                                </p>
+                                <div class="flip-card__cta">
+                                    <span>翻回正面</span>
+                                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M21 12a9 9 0 1 1-3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M21 3v6h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 卡 5 -->
+                    <div class="flip-card" tabindex="0" role="button" aria-label="翻面查看詳細原因">
+                        <div class="flip-card__inner">
+                            <div class="flip-card__face flip-card__front">
+                                <div class="flip-card__no">05</div>
+                                <h4 class="flip-card__title">倉儲多功能</h4>
+                                <p class="flip-card__hint-line">地板下還能用：飼養家禽、堆木柴、晾漁網。</p>
+                                <div class="flip-card__cta">
+                                    <span>查看原理</span>
+                                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M3 12a9 9 0 1 0 3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 3v6h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                            <div class="flip-card__face flip-card__back">
+                                <h4 class="flip-card__back-title">SCIENCE　·　空間設計</h4>
+                                <p class="flip-card__back-text">
+                                    把家分成「<b>上下兩層</b>」使用，上層生活、下層工作與儲藏，空間效率倍增。這是現代「<em>樓中樓</em>」、「<em>透天厝一樓做車庫</em>」概念的<b>千年前版本</b>。
+                                </p>
+                                <div class="flip-card__cta">
+                                    <span>翻回正面</span>
+                                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M21 12a9 9 0 1 1-3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M21 3v6h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 卡 6 -->
+                    <div class="flip-card" tabindex="0" role="button" aria-label="翻面查看詳細原因">
+                        <div class="flip-card__inner">
+                            <div class="flip-card__face flip-card__front">
+                                <div class="flip-card__no">06</div>
+                                <h4 class="flip-card__title">防禦與隱私</h4>
+                                <p class="flip-card__hint-line">晚上把獨木梯收起，就形成天然防線。</p>
+                                <div class="flip-card__cta">
+                                    <span>查看原理</span>
+                                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M3 12a9 9 0 1 0 3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 3v6h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                            <div class="flip-card__face flip-card__back">
+                                <h4 class="flip-card__back-title">SCIENCE　·　防禦原理</h4>
+                                <p class="flip-card__back-text">
+                                    進出唯一通道是<b>獨木梯</b>，晚上收起後外敵無法靠近，等於「<em>會關起來的橋</em>」。家屋同時成為一座<b>小型堡壘</b>，這也是為什麼許多干欄屋的進口設於屋體中段，視野與防守都最佳。
+                                </p>
+                                <div class="flip-card__cta">
+                                    <span>翻回正面</span>
+                                    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M21 12a9 9 0 1 1-3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M21 3v6h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 建造步驟 -->
+                <h3 class="mini-h">六個步驟，建一座千年不倒的家</h3>
+                <div class="know-grid cols-3">
+                    <article class="know-card">
+                        <div class="know-card__no">STEP · 01</div>
+                        <h4 class="know-card__title">選地與整地</h4>
+                        <div class="know-card__body">
+                            <p>選擇<b>地勢稍高、靠近水源</b>的平台。先清除雜草、踩實地面，並依日照方向決定屋向（通常坐北朝南、避開冬季東北季風）。</p>
+                        </div>
+                    </article>
+                    <article class="know-card">
+                        <div class="know-card__no">STEP · 02</div>
+                        <h4 class="know-card__title">挖柱洞、立主柱</h4>
+                        <div class="know-card__body">
+                            <p>挖出 <b>4–6 個深約 60 公分的柱洞</b>，將木柱底部削尖、火烤防腐後立入，柱腳放<b>礎石</b>避免直接吸水。柱洞排列方式決定了屋型。</p>
+                        </div>
+                    </article>
+                    <article class="know-card">
+                        <div class="know-card__no">STEP · 03</div>
+                        <h4 class="know-card__title">架橫梁與地板</h4>
+                        <div class="know-card__body">
+                            <p>在木柱頂端架設<b>主橫梁與次梁</b>，再鋪上厚木板或竹條作為居住層地板。樑柱接合不使用釘子，而是用<b>榫卯與藤條綑綁</b>。</p>
+                        </div>
+                    </article>
+                    <article class="know-card">
+                        <div class="know-card__no">STEP · 04</div>
+                        <h4 class="know-card__title">立牆與門窗</h4>
+                        <div class="know-card__body">
+                            <p>牆面以<b>竹片或木板編成</b>，外塗草泥防雨。留出對流窗戶與門口，門口朝向通常配合<b>家族禁忌或方位信仰</b>。</p>
+                        </div>
+                    </article>
+                    <article class="know-card">
+                        <div class="know-card__no">STEP · 05</div>
+                        <h4 class="know-card__title">蓋茅草屋頂</h4>
+                        <div class="know-card__body">
+                            <p>以<b>茅草、蘆葦或棕櫚葉</b>分層鋪疊，屋頂角度 45° 以上利於排水。屋頂厚度可達 30 公分，<b>夏涼冬暖</b>，5–10 年需重鋪一次。</p>
+                        </div>
+                    </article>
+                    <article class="know-card">
+                        <div class="know-card__no">STEP · 06</div>
+                        <h4 class="know-card__title">做獨木梯與圍欄</h4>
+                        <div class="know-card__body">
+                            <p>選一根筆直的整木，用石斧在一面<b>鑿出階梯狀凹痕</b>即成獨木梯。屋外四周加圍欄，形成可遠眺的「家戶陽台」。</p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 我們怎麼知道？柱洞證據 -->
+                <div class="tip-box">
+                    <div class="tip-box__icon">?</div>
+                    <div>
+                        <div class="tip-box__title">考古學家怎麼知道房子長這樣？</div>
+                        <div class="tip-box__body">
+                            千年前的木頭早已腐朽消失，但<b>柱子曾經立過的洞</b>會在土壤裡留下顏色與密度不同的痕跡，稱為<b>「柱洞」（Postholes）</b>。考古學家把整片柱洞畫在地圖上，根據它們的<em>排列方式、間距、深度</em>，就能反推出當時建築的<b>大小、形狀、屋型方向</b>。十三行遺址至今已發現超過 <b>400 個柱洞</b>，是還原干欄式建築最重要的證據。
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 全球同類建築比較 -->
+                <h3 class="mini-h">放眼世界：干欄式建築的「親戚們」</h3>
+                <p style="font-size:14.5px;line-height:1.95;color:var(--c-text-soft);margin-bottom:12px;">
+                    十三行人的房子並不孤單，許多濕熱地區的民族都發展出類似的建築傳統。下表整理出與十三行干欄屋最相關的幾個建築文化，可以看出南島語族共同的建築 DNA：
+                </p>
+                <table class="cmp-table">
+                    <thead>
+                        <tr>
+                            <th>地區／文化</th>
+                            <th>建築特徵</th>
+                            <th>主要功能</th>
+                            <th>共通智慧</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>台灣・十三行</td>
+                            <td>木柱架高、茅草屋頂、獨木梯</td>
+                            <td>防潮、避洪、儲物</td>
+                            <td>南島語族海洋聚落型態</td>
+                        </tr>
+                        <tr>
+                            <td>台灣・卑南／鄒族</td>
+                            <td>家屋與穀倉皆採干欄式</td>
+                            <td>穀倉防鼠、家屋防潮</td>
+                            <td>沿用至 20 世紀的活化石</td>
+                        </tr>
+                        <tr>
+                            <td>中國・雲南傣族</td>
+                            <td>木造高腳屋、雙坡屋頂</td>
+                            <td>適應雲南濕熱氣候</td>
+                            <td>離地約 2 公尺，下層飼養家畜</td>
+                        </tr>
+                        <tr>
+                            <td>越南・東山文化</td>
+                            <td>銅鼓上刻有干欄屋圖案</td>
+                            <td>祭祀、居住、貯藏</td>
+                            <td>距今 2500 年仍可見圖像</td>
+                        </tr>
+                        <tr>
+                            <td>印尼・蘇拉威西托拉查</td>
+                            <td>船型屋頂、雕花木柱</td>
+                            <td>居住與家族象徵</td>
+                            <td>屋型象徵航向祖先的船</td>
+                        </tr>
+                        <tr>
+                            <td>菲律賓・巴塔克族</td>
+                            <td>竹編高腳屋、橫推式拉門</td>
+                            <td>颱風帶與雨季防護</td>
+                            <td>結構輕量，便於修補重建</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- 建築 vs 凹穴 比較 -->
+                <h3 class="mini-h">為什麼不直接住地面？干欄 vs 平地 vs 半穴居</h3>
+                <table class="cmp-table">
+                    <thead>
+                        <tr>
+                            <th>建築類型</th>
+                            <th>離地高度</th>
+                            <th>優點</th>
+                            <th>缺點</th>
+                            <th>適合環境</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>干欄式</td>
+                            <td>1.5–2.5 公尺</td>
+                            <td>防潮、避洪、避獸、通風</td>
+                            <td>建造費工、需大量木材</td>
+                            <td>河口、濕熱、低地</td>
+                        </tr>
+                        <tr>
+                            <td>平地式</td>
+                            <td>0 公尺（地面）</td>
+                            <td>建造簡單、成本低</td>
+                            <td>潮濕、易進水、防禦差</td>
+                            <td>乾燥、高地、台地</td>
+                        </tr>
+                        <tr>
+                            <td>半穴居</td>
+                            <td>−0.5 ~ −1 公尺</td>
+                            <td>冬暖夏涼、防風</td>
+                            <td>易積水、採光差</td>
+                            <td>寒冷、強風地區</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- 室內生活想像 -->
+                <h3 class="mini-h">走進屋內：他們在裡面做什麼？</h3>
+                <div class="two-col">
+                    <div class="two-col__col">
+                        <p>想像你是一個十三行的孩子。清晨醒來，從竹編的牆縫看見河口的薄霧，地板下傳來雞鴨的聲音。母親在<b>屋內中央的火塘</b>邊煮食，煙從茅草屋頂的縫隙緩緩飄出。火塘是家的中心，同時負責<b>煮飯、取暖、驅蚊、防潮</b>四種功能。</p>
+                        <p>屋內並沒有像現代的隔間，而是用<b>不同高度的木板與藤蓆</b>劃分出睡眠區、起居區、儲物區。家人們圍著火塘睡覺，這也是<b>家族凝聚力</b>的核心場域。</p>
+                    </div>
+                    <div class="two-col__col">
+                        <p>白天，男人下到河口捕魚、進山打獵，女人則在屋內或屋下空地<b>製陶、織布、照料孩子</b>。地板下的空間是家庭的「工作場」，可以遮蔭工作、晾曬漁網、修補石器。</p>
+                        <p>夜晚，獨木梯收起，全家圍著火塘聽長輩說故事——關於祖先怎麼到這座河口、關於海上的神靈、關於那些不可以說的禁忌。<em>家屋不只是建築，它是文化記憶的容器。</em></p>
+                    </div>
+                </div>
+
+                <div class="pull-quote">
+                    <p class="pull-quote__text">當你抬頭看見一座架高的屋頂，你其實是在看一個族群與環境千年協商後得到的最佳答案。</p>
+                    <p class="pull-quote__cite">— 建築人類學的觀點</p>
+                </div>
+
+                <!-- 迷思破解 -->
+                <div class="tip-box is-myth">
+                    <div class="tip-box__icon">!</div>
+                    <div>
+                        <div class="tip-box__title">迷思破解：干欄屋不等於「樹屋」</div>
+                        <div class="tip-box__body">
+                            許多人會把干欄式建築誤認為<b>「蓋在樹上的房子」</b>。事實上，干欄屋的木柱是<em>立在地面上</em>的人造柱子，並非利用活的樹幹。樹屋（Tree house）是另一種建築形式，會隨樹木生長而不穩定，並不適合做為長期家屋。十三行人的房子，是<b>精準計算過的工程作品</b>，每根柱子都有它的位置與功能。
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== 子單元 1-3：單元總結與評量 ===== -->
+            <section id="sub-1-3" class="sub-section" aria-labelledby="sub-1-3-title">
+                <header class="sub-section__head">
+                    <span class="sub-section__index">1-3</span>
+                    <div>
+                        <h2 id="sub-1-3-title" class="sub-section__title">單元總結與評量</h2>
+                        <p class="sub-section__sub">看完影片後，運用你剛剛學到的證據，找出正確答案。</p>
+                    </div>
+                    <span class="sub-section__time">15 min</span>
+                </header>
+
+                <div class="summary-grid">
+                    <!-- 清水模影片框 -->
+                    <div class="video-frame">
+                        <div class="video-frame__inner">
+                            <div class="video-placeholder" role="img" aria-label="單元總結影片">
+                                <svg viewBox="0 0 80 80" width="64" height="64" aria-hidden="true">
+                                    <circle cx="40" cy="40" r="38" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <polygon points="32,26 32,54 56,40" fill="currentColor"/>
+                                </svg>
+                                <p>單元總結影片 ｜ 03:42</p>
+                            </div>
+                        </div>
+                        <div class="video-frame__caption">
+                            <span>VIDEO&nbsp;01</span>
+                            <span>初識十三行・回顧</span>
+                        </div>
+                    </div>
+
+                    <!-- 證據點選測驗 -->
+                    <div class="quiz" id="quiz">
+                        <span class="quiz__eyebrow">EVIDENCE PICK　・　證據點選</span>
+                        <h3 class="quiz__q">下列哪一件文物，最能證明十三行人曾「煉鐵」？</h3>
+                        <div class="quiz__options">
+                            <button class="quiz-opt" type="button" data-correct="false">
+                                <div class="quiz-opt__img" aria-hidden="true">
+                                    <svg viewBox="0 0 80 80" width="56" height="56"><ellipse cx="40" cy="50" rx="26" ry="20" fill="#C8A878" stroke="#6B4A2A" stroke-width="2"/><ellipse cx="40" cy="36" rx="18" ry="6" fill="#A88A5C" stroke="#6B4A2A" stroke-width="2"/></svg>
+                                </div>
+                                <span class="quiz-opt__label">陶罐</span>
+                            </button>
+                            <button class="quiz-opt" type="button" data-correct="true">
+                                <div class="quiz-opt__img" aria-hidden="true">
+                                    <svg viewBox="0 0 80 80" width="56" height="56"><path d="M20 60 L40 24 L60 60 Z" fill="#6E6E6E" stroke="#2E2E2E" stroke-width="2"/><circle cx="40" cy="46" r="4" fill="#FF7A45"/></svg>
+                                </div>
+                                <span class="quiz-opt__label">煉鐵爐渣</span>
+                            </button>
+                            <button class="quiz-opt" type="button" data-correct="false">
+                                <div class="quiz-opt__img" aria-hidden="true">
+                                    <svg viewBox="0 0 80 80" width="56" height="56"><circle cx="40" cy="40" r="20" fill="#7FB3D5" stroke="#1F3A5F" stroke-width="2"/><circle cx="40" cy="40" r="6" fill="#fff"/></svg>
+                                </div>
+                                <span class="quiz-opt__label">玻璃珠</span>
+                            </button>
+                        </div>
+                        <p class="quiz__feedback" id="quizFeedback" aria-live="polite"></p>
+                    </div>
+                </div>
+
+                <!-- 光點動效容器 -->
+                <div class="celebrate" id="celebrate" aria-hidden="true"></div>
+
+                <!-- ===== 文物盲盒（隨機抽卡互動） ===== -->
+                <div class="mystery" id="mysteryBox">
+                    <div class="mystery__head">
+                        <span class="mystery__eyebrow">RANDOM ARTIFACT　·　文物盲盒</span>
+                        <h3 class="mystery__title">打開神秘木箱，遇見十三行的一件文物</h3>
+                        <p class="mystery__lead">這個箱子裡有 <b>8 件十三行遺址出土的代表文物</b>。點擊按鈕隨機抽出一件，認識它背後的故事。每次抽到的可能都不一樣！</p>
+                    </div>
+
+                    <div class="mystery__stage">
+                        <div class="mystery__box" id="mysteryBoxImg" aria-hidden="true">
+                            <svg class="mystery__box-svg" viewBox="0 0 100 100" id="mysterySvg"></svg>
+                        </div>
+
+                        <div class="mystery__info is-empty" id="mysteryInfo">
+                            <div>
+                                <div class="mystery__info-head">
+                                    <span class="mystery__chip" id="mysteryChip">尚未抽取</span>
+                                </div>
+                                <h4 class="mystery__name" id="mysteryName">？？？？</h4>
+                                <p class="mystery__en" id="mysteryEn">UNKNOWN ARTIFACT</p>
+                                <p class="mystery__desc" id="mysteryDesc">點擊下方「打開盲盒」按鈕，從十三行遺址中隨機抽出一件文物。每一件都是這座千年聚落留給後世的訊息——你會抽到什麼呢？</p>
+                            </div>
+                            <div class="mystery__stats" id="mysteryStats" style="display:none;">
+                                <span><b>—</b>距今年代</span>
+                                <span><b>—</b>出土數量</span>
+                                <span><b>—</b>稀有度</span>
+                            </div>
+                            <button class="mystery__btn" type="button" id="mysteryBtn">
+                                <svg viewBox="0 0 24 24" width="14" height="14"><path d="M3 12a9 9 0 1 0 3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 3v6h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                <span id="mysteryBtnText">打開盲盒</span>
+                            </button>
+                            <span class="mystery__count" id="mysteryCount">已開啟 0 次　·　共 8 種文物</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="divider">REVIEW　·　學習總整理</div>
+
+                <!-- 重點回顧 -->
+                <h3 class="mini-h">單元一・五個你一定要記得的重點</h3>
+                <div class="lead-block">
+                    <span class="lead-block__eyebrow">KEY TAKEAWAYS</span>
+                    <h4 class="lead-block__title">把整個單元濃縮成五句話</h4>
+                    <div class="lead-block__body">
+                        <p><strong>① 十三行文化</strong>是台灣<em>鐵器時代晚期</em>最具代表性的考古文化，距今約 <em>1800–500 年前</em>，主要分布於淡水河口南岸。</p>
+                        <p><strong>② 考古學</strong>不是「挖寶」，而是透過<em>地層、上下文與科學分析</em>，重建沒有文字記載的人類歷史。每一塊陶片都有它的故事。</p>
+                        <p><strong>③ 干欄式建築</strong>是十三行人為了適應<em>河口潮濕環境</em>的智慧設計，透過架高的木柱達成防潮、避洪、避獸與通風四大功能。</p>
+                        <p><strong>④ 柱洞</strong>是考古學家還原建築外貌的關鍵證據——木頭會腐朽，但它在土壤裡留下的「印章」可以保存上千年。</p>
+                        <p><strong>⑤ 十三行人並不孤立</strong>，從出土的<em>銅鏡、錢幣、玻璃珠</em>可看出他們是南島語族海洋貿易網的一個重要節點，與東南亞甚至中國都有交流。</p>
+                    </div>
+                </div>
+
+                <!-- 進階測驗（多題） -->
+                <h3 class="mini-h">進階小測驗：5 題挑戰你的考古腦</h3>
+                <p style="font-size:14px;line-height:1.85;color:var(--c-text-soft);margin-bottom:18px;">
+                    試試看不偷看上面的教材，能答對幾題？點擊選項即可作答，作答後會顯示答案說明。
+                </p>
+
+                <div class="quiz-bank" id="quizBank">
+                    <!-- Q1 -->
+                    <div class="quiz-q" data-correct="b">
+                        <span class="quiz-q__no">QUESTION · 01</span>
+                        <h4 class="quiz-q__text">十三行文化屬於台灣史前史的哪一個時期？</h4>
+                        <div class="quiz-q__choices">
+                            <button class="quiz-choice" data-ans="a"><span class="quiz-choice__letter">A</span><span>舊石器時代</span></button>
+                            <button class="quiz-choice" data-ans="b"><span class="quiz-choice__letter">B</span><span>鐵器時代晚期</span></button>
+                            <button class="quiz-choice" data-ans="c"><span class="quiz-choice__letter">C</span><span>新石器時代早期</span></button>
+                            <button class="quiz-choice" data-ans="d"><span class="quiz-choice__letter">D</span><span>青銅器時代</span></button>
+                        </div>
+                        <p class="quiz-q__hint">十三行文化距今約 1800–500 年前，正屬於台灣的<b>鐵器時代晚期</b>，遺址內出土了大量鐵器與煉鐵爐渣即是重要證據。</p>
+                    </div>
+
+                    <!-- Q2 -->
+                    <div class="quiz-q" data-correct="c">
+                        <span class="quiz-q__no">QUESTION · 02</span>
+                        <h4 class="quiz-q__text">「干欄式建築」最主要解決的問題是什麼？</h4>
+                        <div class="quiz-q__choices">
+                            <button class="quiz-choice" data-ans="a"><span class="quiz-choice__letter">A</span><span>讓房子看起來比較高貴</span></button>
+                            <button class="quiz-choice" data-ans="b"><span class="quiz-choice__letter">B</span><span>方便仰望星空進行天文觀測</span></button>
+                            <button class="quiz-choice" data-ans="c"><span class="quiz-choice__letter">C</span><span>適應潮濕、避免洪水與蟲獸侵擾</span></button>
+                            <button class="quiz-choice" data-ans="d"><span class="quiz-choice__letter">D</span><span>節省土地以擴大耕地面積</span></button>
+                        </div>
+                        <p class="quiz-q__hint">干欄屋的核心目的是<b>環境適應</b>——河口濕地長期潮濕且常有洪水，架高設計可同時解決防潮、避洪、避蟲三大問題。</p>
+                    </div>
+
+                    <!-- Q3 -->
+                    <div class="quiz-q" data-correct="d">
+                        <span class="quiz-q__no">QUESTION · 03</span>
+                        <h4 class="quiz-q__text">考古學家發掘時，為什麼要把土倒進「篩網」？</h4>
+                        <div class="quiz-q__choices">
+                            <button class="quiz-choice" data-ans="a"><span class="quiz-choice__letter">A</span><span>把土壤分類賣給農民</span></button>
+                            <button class="quiz-choice" data-ans="b"><span class="quiz-choice__letter">B</span><span>避免大塊石頭傷到工人</span></button>
+                            <button class="quiz-choice" data-ans="c"><span class="quiz-choice__letter">C</span><span>讓土壤裡的水分蒸發</span></button>
+                            <button class="quiz-choice" data-ans="d"><span class="quiz-choice__letter">D</span><span>找出米粒大小的小型文物（如玻璃珠、魚骨）</span></button>
+                        </div>
+                        <p class="quiz-q__hint">篩網的目的是<b>不放過任何小證據</b>。許多關鍵文物（如玻璃珠、魚骨、種子）非常細小，肉眼挖掘時容易忽略。</p>
+                    </div>
+
+                    <!-- Q4 -->
+                    <div class="quiz-q" data-correct="a">
+                        <span class="quiz-q__no">QUESTION · 04</span>
+                        <h4 class="quiz-q__text">出土的「唐宋錢幣與玻璃珠」最能說明十三行人的哪一面？</h4>
+                        <div class="quiz-q__choices">
+                            <button class="quiz-choice" data-ans="a"><span class="quiz-choice__letter">A</span><span>他們與外界存在貿易往來，並非與世隔絕</span></button>
+                            <button class="quiz-choice" data-ans="b"><span class="quiz-choice__letter">B</span><span>他們會自己鑄造中國風格的錢幣</span></button>
+                            <button class="quiz-choice" data-ans="c"><span class="quiz-choice__letter">C</span><span>他們其實是唐朝人，遷徙到台灣定居</span></button>
+                            <button class="quiz-choice" data-ans="d"><span class="quiz-choice__letter">D</span><span>玻璃珠是天然形成的，與貿易無關</span></button>
+                        </div>
+                        <p class="quiz-q__hint">舶來品的存在是<b>貿易網絡</b>的關鍵證據。十三行作為海口聚落，是南島語族海洋貿易的一個節點。</p>
+                    </div>
+
+                    <!-- Q5 -->
+                    <div class="quiz-q" data-correct="b">
+                        <span class="quiz-q__no">QUESTION · 05</span>
+                        <h4 class="quiz-q__text">「十三行」這個名字的由來最可能是？</h4>
+                        <div class="quiz-q__choices">
+                            <button class="quiz-choice" data-ans="a"><span class="quiz-choice__letter">A</span><span>遺址出土了 13 棟干欄式房屋</span></button>
+                            <button class="quiz-choice" data-ans="b"><span class="quiz-choice__letter">B</span><span>沿用清代當地「十三行郊」的地名</span></button>
+                            <button class="quiz-choice" data-ans="c"><span class="quiz-choice__letter">C</span><span>由 13 位考古學家共同命名</span></button>
+                            <button class="quiz-choice" data-ans="d"><span class="quiz-choice__letter">D</span><span>因為遺址位在淡水河口第 13 公里處</span></button>
+                        </div>
+                        <p class="quiz-q__hint">「十三行」是地名沿用。清代此地有「十三行郊」進行兩岸貿易，考古界沿用地名稱呼遺址，這也是台灣考古學常見的命名習慣。</p>
+                    </div>
+                </div>
+
+                <!-- 名詞解釋 -->
+                <h3 class="mini-h">關鍵名詞解釋</h3>
+                <div class="glossary">
+                    <div class="glossary__term">
+                        <div class="glossary__word">
+                            <span class="glossary__zh">考古學</span>
+                            <span class="glossary__en">Archaeology</span>
+                        </div>
+                        <p class="glossary__def">透過物質遺存重建過去人類生活的學科，特別著重於沒有文字記載的史前時代研究。</p>
+                    </div>
+                    <div class="glossary__term">
+                        <div class="glossary__word">
+                            <span class="glossary__zh">遺址</span>
+                            <span class="glossary__en">Archaeological Site</span>
+                        </div>
+                        <p class="glossary__def">過去人類活動所遺留下來、具有研究價值的地點，包含遺物、遺跡與其所在的環境。</p>
+                    </div>
+                    <div class="glossary__term">
+                        <div class="glossary__word">
+                            <span class="glossary__zh">干欄式建築</span>
+                            <span class="glossary__en">Pile Dwelling</span>
+                        </div>
+                        <p class="glossary__def">以木柱將居住空間架高離地的建築形式，廣泛分布於東亞、東南亞濕熱地區。</p>
+                    </div>
+                    <div class="glossary__term">
+                        <div class="glossary__word">
+                            <span class="glossary__zh">柱洞</span>
+                            <span class="glossary__en">Posthole</span>
+                        </div>
+                        <p class="glossary__def">建築木柱腐朽後在土壤中留下的痕跡，是還原史前建築外型的關鍵考古證據。</p>
+                    </div>
+                    <div class="glossary__term">
+                        <div class="glossary__word">
+                            <span class="glossary__zh">鐵器時代</span>
+                            <span class="glossary__en">Iron Age</span>
+                        </div>
+                        <p class="glossary__def">人類開始大量使用鐵製工具的時代。台灣的鐵器時代相對較晚，十三行文化即屬此時期。</p>
+                    </div>
+                    <div class="glossary__term">
+                        <div class="glossary__word">
+                            <span class="glossary__zh">碳十四定年</span>
+                            <span class="glossary__en">Radiocarbon Dating</span>
+                        </div>
+                        <p class="glossary__def">利用有機物中碳同位素 C¹⁴ 的衰變比例，推算其年代的方法，常用於 5 萬年內的有機遺物。</p>
+                    </div>
+                    <div class="glossary__term">
+                        <div class="glossary__word">
+                            <span class="glossary__zh">南島語族</span>
+                            <span class="glossary__en">Austronesian</span>
+                        </div>
+                        <p class="glossary__def">語言學上一支以海洋為舞台、分布橫跨太平洋的族群，台灣被認為是其重要的起源地之一。</p>
+                    </div>
+                    <div class="glossary__term">
+                        <div class="glossary__word">
+                            <span class="glossary__zh">煉鐵爐渣</span>
+                            <span class="glossary__en">Iron Slag</span>
+                        </div>
+                        <p class="glossary__def">煉鐵過程中產生的雜質殘渣，是判斷一地是否曾有冶鐵活動的直接證據。</p>
+                    </div>
+                    <div class="glossary__term">
+                        <div class="glossary__word">
+                            <span class="glossary__zh">人面陶罐</span>
+                            <span class="glossary__en">Anthropomorphic Pottery</span>
+                        </div>
+                        <p class="glossary__def">十三行文化中最具代表性的器物，陶罐上塑有人臉造型，推測與祭祀或喪葬信仰有關。</p>
+                    </div>
+                    <div class="glossary__term">
+                        <div class="glossary__word">
+                            <span class="glossary__zh">上下文</span>
+                            <span class="glossary__en">Context</span>
+                        </div>
+                        <p class="glossary__def">文物在遺址中的位置、地層與週邊伴隨物，是考古學判讀其意義最重要的依據。</p>
+                    </div>
+                </div>
+
+                <!-- 延伸閱讀 -->
+                <h3 class="mini-h">想知道更多？延伸閱讀清單</h3>
+                <ul class="reading-list">
+                    <li>
+                        <span class="reading-list__tag web">官方網站</span>
+                        <div>
+                            <span class="reading-list__title">新北市立十三行博物館</span>
+                            <span class="reading-list__author">線上展覽、典藏資料庫、最新特展資訊</span>
+                        </div>
+                        <span class="reading-list__arrow" aria-hidden="true">→</span>
+                    </li>
+                    <li>
+                        <span class="reading-list__tag book">書籍</span>
+                        <div>
+                            <span class="reading-list__title">《十三行文化的故事》</span>
+                            <span class="reading-list__author">適合國小高年級至國中的入門讀物，介紹聚落、文物與發掘史</span>
+                        </div>
+                        <span class="reading-list__arrow" aria-hidden="true">→</span>
+                    </li>
+                    <li>
+                        <span class="reading-list__tag book">書籍</span>
+                        <div>
+                            <span class="reading-list__title">《台灣考古學》</span>
+                            <span class="reading-list__author">劉益昌等／台灣考古學各文化分區的綜覽教材，含十三行專章</span>
+                        </div>
+                        <span class="reading-list__arrow" aria-hidden="true">→</span>
+                    </li>
+                    <li>
+                        <span class="reading-list__tag paper">學術論文</span>
+                        <div>
+                            <span class="reading-list__title">「十三行遺址出土玻璃珠的化學分析與來源研究」</span>
+                            <span class="reading-list__author">透過科學分析探討玻璃珠來自東南亞貿易圈的可能性</span>
+                        </div>
+                        <span class="reading-list__arrow" aria-hidden="true">→</span>
+                    </li>
+                    <li>
+                        <span class="reading-list__tag video">影片</span>
+                        <div>
+                            <span class="reading-list__title">公視紀錄片：尋找十三行</span>
+                            <span class="reading-list__author">從 1989 年汙水廠搶救考古，到博物館興建的影像紀錄</span>
+                        </div>
+                        <span class="reading-list__arrow" aria-hidden="true">→</span>
+                    </li>
+                    <li>
+                        <span class="reading-list__tag web">線上資源</span>
+                        <div>
+                            <span class="reading-list__title">中央研究院・台灣考古數位典藏</span>
+                            <span class="reading-list__author">收錄遺址出土文物高清照片與發掘紀錄</span>
+                        </div>
+                        <span class="reading-list__arrow" aria-hidden="true">→</span>
+                    </li>
+                    <li>
+                        <span class="reading-list__tag book">書籍</span>
+                        <div>
+                            <span class="reading-list__title">《島嶼浮世繪：日治臺灣的風物詩》延伸對照</span>
+                            <span class="reading-list__author">對照清領至日治時期的淡水河口地景變遷</span>
+                        </div>
+                        <span class="reading-list__arrow" aria-hidden="true">→</span>
+                    </li>
+                </ul>
+
+                <!-- 行動呼籲 -->
+                <div class="pull-quote">
+                    <p class="pull-quote__text">下一次走在淡水河口，試著閉上眼睛——千年前，這裡有一座聚落、一群人，他們的故事，剛剛已經被你讀完了。</p>
+                    <p class="pull-quote__cite">— 致每一位完成單元一的小小考古學家</p>
+                </div>
+            </section>
+
+            <footer class="site-footer">
+                <p>© 2026 十三行行動博物館 ｜ 畢業專題作品．本網頁僅為教育用途，視覺風格參考新北市立十三行博物館官方網站。</p>
+            </footer>
+
+        </main>
+    </div>
+
+    <!-- ===== Tooltip 全域容器 ===== -->
+    <div class="floating-tip" id="floatingTip" role="tooltip" hidden></div>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>
